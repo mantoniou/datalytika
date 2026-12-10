@@ -2,6 +2,9 @@
 
 This is the Datalytika website. You can change all the text yourself **without touching any code**: every word on the site lives in a few plain text files.
 
+- Live site: https://mantoniou.github.io/datalytika/
+- Repository (where you edit): https://github.com/mantoniou/datalytika
+
 ## Where each piece of text lives
 
 | What you see on the site | File to open | What to look for |
