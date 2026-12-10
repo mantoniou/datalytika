@@ -71,7 +71,7 @@
 - id: "groupify"
   name: "Groupify"
   tile_image: "/assets/images/product-groupify-tile-placeholder.svg"
-  tile_alt: "Groupify product artwork"
+  tile_alt: "Scatter plot with three colour-coded clusters and the text Automated Segmentation"
   heading: "Groupify – Smart Automated Segmentation for Your Data"
   screenshot: "/assets/images/product-groupify-screenshot-placeholder.svg"
   screenshot_alt: "Screenshots of the Groupify application"
