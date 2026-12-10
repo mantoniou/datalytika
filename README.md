@@ -86,7 +86,6 @@ The real pictures from the old site could not be copied, so the site currently s
 | `service-training-placeholder.svg` | Services – Professional Training & Upskilling (round) | `_data/services.yml` | square, at least 700 × 700 px |
 | `product-foresight-tile-placeholder.svg` | Products – Foresight tile at the top | `_data/products.yml` | about 870 × 940 px |
 | `product-groupify-tile-placeholder.svg` | Products – Groupify tile at the top | `_data/products.yml` | about 870 × 940 px |
-| `product-groupify-screenshot-placeholder.svg` | Products – Groupify app screenshots | `_data/products.yml` | about 1200 × 680 px |
 
 Product tiles: the product name ("FORESIGHT", "GROUPIFY") is written on top of the picture by the site itself, so the picture should **not** contain the name.
 
