@@ -10,7 +10,7 @@
   tile_image: "/assets/images/product-foresight-tile-placeholder.svg"
   tile_alt: "Time-series forecast chart with the text Accurate Forecasting"
   heading: "Foresight – Accurate Forecasting for Your Business"
-  screenshot: "/assets/images/product-foresight-screenshot-placeholder.svg"
+  screenshot: "/assets/images/product-foresight-screenshot.png"
   screenshot_alt: "Screenshots of the Foresight application"
 
   intro_heading: "Unlock the power of AI-driven time series forecasting with Foresight"
