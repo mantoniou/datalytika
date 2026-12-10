@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="380" viewBox="0 0 680 380" role="img" aria-label="Placeholder for Retentio application screenshots">
+  <!-- PLACEHOLDER: replace with a real screenshot of the Retentio application -->
+  <rect width="680" height="380" fill="#eef1f5"/>
+
+  <!-- window -->
+  <rect x="30" y="24" width="620" height="332" rx="8" fill="#ffffff" stroke="#c9d1dc"/>
+  <rect x="30" y="24" width="620" height="30" rx="8" fill="#1d5fa8"/>
+  <rect x="30" y="44" width="620" height="10" fill="#1d5fa8"/>
+  <circle cx="48" cy="39" r="4" fill="#ffffff" fill-opacity="0.6"/>
+  <circle cx="62" cy="39" r="4" fill="#ffffff" fill-opacity="0.6"/>
+  <circle cx="76" cy="39" r="4" fill="#ffffff" fill-opacity="0.6"/>
+
+  <!-- sidebar: predictor checkboxes -->
+  <rect x="30" y="54" width="150" height="302" fill="#f5f7fa"/>
+  <g fill="#ffffff" stroke="#9aa7b8">
+    <rect x="46" y="76" width="12" height="12" rx="2"/>
+    <rect x="46" y="102" width="12" height="12" rx="2"/>
+    <rect x="46" y="128" width="12" height="12" rx="2"/>
+    <rect x="46" y="154" width="12" height="12" rx="2"/>
+    <rect x="46" y="180" width="12" height="12" rx="2"/>
+  </g>
+  <g fill="#1d5fa8">
+    <rect x="48" y="78" width="8" height="8" rx="1"/>
+    <rect x="48" y="104" width="8" height="8" rx="1"/>
+    <rect x="48" y="156" width="8" height="8" rx="1"/>
+  </g>
+  <g fill="#c9d1dc">
+    <rect x="66" y="78" width="90" height="8" rx="4"/>
+    <rect x="66" y="104" width="70" height="8" rx="4"/>
+    <rect x="66" y="130" width="84" height="8" rx="4"/>
+    <rect x="66" y="156" width="64" height="8" rx="4"/>
+    <rect x="66" y="182" width="78" height="8" rx="4"/>
+  </g>
+  <rect x="46" y="214" width="118" height="26" rx="4" fill="#1d5fa8"/>
+
+  <!-- model comparison bars -->
+  <g fill="#7fb3e6">
+    <rect x="210" y="80" width="150" height="14" rx="3"/>
+    <rect x="210" y="104" width="170" height="14" rx="3"/>
+    <rect x="210" y="152" width="140" height="14" rx="3"/>
+  </g>
+  <rect x="210" y="128" width="196" height="14" rx="3" fill="#ff7a6b"/>
+
+  <!-- results table -->
+  <g fill="#e3e8ef">
+    <rect x="210" y="196" width="410" height="18"/>
+  </g>
+  <g fill="#c9d1dc">
+    <rect x="218" y="226" width="80" height="8" rx="4"/>
+    <rect x="218" y="250" width="80" height="8" rx="4"/>
+    <rect x="218" y="274" width="80" height="8" rx="4"/>
+    <rect x="218" y="298" width="80" height="8" rx="4"/>
+  </g>
+  <g>
+    <rect x="420" y="226" width="160" height="8" rx="4" fill="#ff7a6b"/>
+    <rect x="420" y="250" width="40" height="8" rx="4" fill="#7fb3e6"/>
+    <rect x="420" y="274" width="110" height="8" rx="4" fill="#ff7a6b"/>
+    <rect x="420" y="298" width="60" height="8" rx="4" fill="#7fb3e6"/>
+  </g>
+
+  <text x="420" y="336" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#6b7787">Screenshot coming soon</text>
+</svg>
