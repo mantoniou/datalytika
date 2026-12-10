@@ -128,3 +128,66 @@
     **Contact us** for more information, book a demo or arrange a free trial.
   button_label: "Contact us"
   button_url: "/contact/"
+
+- id: "retentio"
+  name: "Retentio"
+  tile_image: "/assets/images/product-retentio-tile.svg"
+  tile_alt: "Bar chart of churn probabilities per customer, with at-risk customers above a threshold line, and the text Churn Prediction"
+  heading: "Retentio – Predict Customer Churn Before It Happens"
+  screenshot: "/assets/images/product-retentio-screenshot-placeholder.svg"
+  screenshot_alt: "Screenshots of the Retentio application"
+
+  intro_heading: "Know which customers are about to leave – and act in time"
+  intro: |
+    **Keeping a customer costs far less than winning a new one.** Retentio uses machine learning to estimate how likely each of your customers is to leave, so you can focus your retention efforts where they matter most.
+
+  what_heading: "What is Retentio?"
+  what: |
+    **Retentio** is an AI-powered churn prediction tool. Upload your customer data, choose the variables you want to use as predictors, and Retentio trains **four different classification models**, compares them with **5-fold cross-validation** and selects the one that performs best on your data.
+
+    The result is a **churn probability for every customer**, together with a clear report that describes the winning model, so you know not only who is at risk, but also how the prediction was made.
+
+  why_heading: "Why Choose Retentio?"
+  features:
+    - title: "Churn Probability for Every Customer:"
+      text: "Get a churn score between 0% and 100% for each of your clients, so you can rank them by risk and spot the ones that need attention first."
+    - title: "Four Models, One Winner:"
+      text: "Instead of relying on a single algorithm, Retentio trains four classifiers on your data and automatically picks the most accurate one. No manual model selection required."
+    - title: "Reliable 5-Fold Cross-Validation:"
+      text: "Every model is tested on five different splits of your data. This gives an honest picture of how well each model predicts churn on customers it has not seen before, and protects you from results that only look good on paper."
+    - title: "You Choose the Predictors:"
+      text: "Select the customer attributes that make sense for your business, such as tenure, contract type, usage, spending or support requests, and see how they drive the prediction."
+    - title: "Transparent Model Report:"
+      text: "A dedicated page describes the winning model and how it performed, so you can understand, trust and explain the results to your team."
+    - title: "User-Friendly Interface:"
+      text: "You don’t need to be a data scientist to use Retentio. Upload, select and train in just a few clicks."
+
+  how_heading: "How Retentio Works"
+  steps:
+    - title: "Upload Your Customer Data:"
+      text: "Upload a file with your customers, their attributes and whether they have churned in the past."
+    - title: "Choose Your Predictors:"
+      text: "Select the variables you want Retentio to use when predicting churn."
+    - title: "Train and Compare:"
+      text: "Retentio trains four classifiers with 5-fold cross-validation and selects the best-performing model."
+    - title: "Act on the Results:"
+      text: "Review the churn probability of every customer and the report on the winning model, then target your retention actions at the customers most likely to leave."
+
+  benefits_heading: "Benefits"
+  benefits:
+    - title: "Reduce Customer Loss:"
+      text: "Identify at-risk customers early and act before they leave."
+    - title: "Spend Retention Budgets Wisely:"
+      text: "Focus offers, calls and campaigns on the customers where they will make the biggest difference."
+    - title: "Decisions You Can Explain:"
+      text: "Understand which model was chosen and how it performs, instead of relying on a black box."
+    - title: "No Data Science Team Needed:"
+      text: "Get robust, validated churn predictions without writing a single line of code."
+
+  cta_heading: "Have questions or want a free trial?"
+  cta_text: |
+    Our team is here to help! If you have any questions about how Retentio works or how it can benefit your business, please feel free to reach out to us.
+
+    **Contact us** for more information, book a demo or arrange a free trial.
+  button_label: "Contact us"
+  button_url: "/contact/"

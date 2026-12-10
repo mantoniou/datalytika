@@ -86,13 +86,15 @@ All pictures are in `assets/images/`. To swap one, either:
 | `service-training.svg` | Services – Professional Training & Upskilling (round) | `_data/services.yml` | square, at least 700 × 700 px |
 | `product-foresight-tile.svg` | Products – Foresight tile at the top | `_data/products.yml` | about 870 × 940 px |
 | `product-groupify-tile.svg` | Products – Groupify tile at the top | `_data/products.yml` | about 870 × 940 px |
+| `product-retentio-tile.svg` | Products – Retentio tile at the top | `_data/products.yml` | about 870 × 940 px |
+| `product-retentio-screenshot-placeholder.svg` | Products – Retentio app screenshots (**placeholder – replace with a real screenshot**) | `_data/products.yml` | about 680 px wide or more |
 | `product-foresight-screenshot.png` | Products – Foresight app screenshots | `_data/products.yml` | about 680 px wide or more |
 | `product-groupify-screenshot.png` | Products – Groupify app screenshots | `_data/products.yml` | about 680 px wide or more |
 | `favicon.svg` | Small icon in the browser tab | `_layouts/default.html` | square |
 
 Service images are cropped to a circle by the site, so keep the important part in the middle.
 
-Product tiles: the product name ("FORESIGHT", "GROUPIFY") is written on top of the picture by the site itself, so the picture should **not** contain the name.
+Product tiles: the product name ("FORESIGHT", "GROUPIFY", "RETENTIO") is written on top of the picture by the site itself, so the picture should **not** contain the name.
 
 Always update the matching `..._alt:` text as well: it describes the picture for blind visitors and search engines.
 

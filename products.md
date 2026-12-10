@@ -4,5 +4,5 @@
 layout: products
 permalink: /products/
 title: "Products"
-description: "Foresight – accurate forecasting for your business. Groupify – smart automated segmentation for your data."
+description: "Foresight – accurate forecasting for your business. Groupify – smart automated segmentation for your data. Retentio – predict customer churn before it happens."
 ---

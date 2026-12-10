@@ -447,10 +447,20 @@ strong { font-weight: 600; color: var(--color-text-strong); }
   display: grid;
   gap: var(--space-l);
   grid-template-columns: 1fr;
-  max-width: calc(918px + 2 * var(--gutter));
+  max-width: calc(1200px + 2 * var(--gutter));
 }
 @media (min-width: 640px) {
   .product-tiles__grid { grid-template-columns: repeat(2, 1fr); gap: 3rem; }
+  /* An odd last tile is centred on its own row instead of sitting on the left. */
+  .product-tile:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 1.5rem);
+  }
+}
+@media (min-width: 960px) {
+  .product-tiles__grid { grid-template-columns: repeat(3, 1fr); }
+  .product-tile:last-child:nth-child(odd) { grid-column: auto; width: auto; }
 }
 
 .product-tile {
