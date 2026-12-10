@@ -1,5 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-label="Placeholder – service image 1">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3a5b"/><stop offset="1" stop-color="#1f8fbf"/></linearGradient></defs>
-  <rect width="400" height="400" fill="url(#g)"/>
-  <text x="50%" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#ffffff" fill-opacity="0.75">Placeholder – service image 1</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-label="Light bulb with a neural network inside, surrounded by data, analytics and strategy icons">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071f38"/>
+      <stop offset="1" stop-color="#1b86b8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7fe3ff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7fe3ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#bg)"/>
+
+  <!-- orbit -->
+  <circle cx="200" cy="195" r="140" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="3 7"/>
+
+  <!-- glow behind the bulb -->
+  <circle cx="200" cy="180" r="105" fill="url(#glow)"/>
+
+  <!-- rays -->
+  <g stroke="#ffffff" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round">
+    <line x1="200" y1="96" x2="200" y2="84"/>
+    <line x1="146" y1="118" x2="138" y2="109"/>
+    <line x1="254" y1="118" x2="262" y2="109"/>
+    <line x1="124" y1="170" x2="112" y2="168"/>
+    <line x1="276" y1="170" x2="288" y2="168"/>
+  </g>
+
+  <!-- light bulb -->
+  <path d="M162,229 A62,62 0 1 1 238,229 C232,236 231,243 231,252 L169,252 C169,243 168,236 162,229 Z"
+        fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"/>
+  <g fill="#ffffff">
+    <rect x="171" y="258" width="58" height="8" rx="4"/>
+    <rect x="175" y="270" width="50" height="8" rx="4"/>
+    <path d="M186,282 h28 a14,10 0 0 1 -28,0 z"/>
+  </g>
+
+  <!-- neural network filament -->
+  <g stroke="#7fe3ff" stroke-opacity="0.75" stroke-width="1.6">
+    <line x1="172" y1="162" x2="200" y2="148"/><line x1="172" y1="162" x2="200" y2="178"/><line x1="172" y1="162" x2="200" y2="208"/>
+    <line x1="172" y1="198" x2="200" y2="148"/><line x1="172" y1="198" x2="200" y2="178"/><line x1="172" y1="198" x2="200" y2="208"/>
+    <line x1="200" y1="148" x2="228" y2="162"/><line x1="200" y1="178" x2="228" y2="162"/><line x1="200" y1="208" x2="228" y2="162"/>
+    <line x1="200" y1="148" x2="228" y2="198"/><line x1="200" y1="178" x2="228" y2="198"/><line x1="200" y1="208" x2="228" y2="198"/>
+    <line x1="200" y1="208" x2="200" y2="236"/>
+  </g>
+  <g fill="#7fe3ff" stroke="#ffffff" stroke-width="1.5">
+    <circle cx="172" cy="162" r="6"/><circle cx="172" cy="198" r="6"/>
+    <circle cx="200" cy="148" r="6"/><circle cx="200" cy="178" r="6"/><circle cx="200" cy="208" r="6"/>
+    <circle cx="228" cy="162" r="6"/><circle cx="228" cy="198" r="6"/>
+  </g>
+
+  <!-- badges on the orbit -->
+  <g fill="#0b2f4e" fill-opacity="0.55" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2">
+    <circle cx="85" cy="115" r="29"/>
+    <circle cx="315" cy="115" r="29"/>
+    <circle cx="200" cy="335" r="29"/>
+  </g>
+
+  <!-- data: database -->
+  <g fill="none" stroke="#ffffff" stroke-width="2.5">
+    <ellipse cx="85" cy="104" rx="13" ry="4.5"/>
+    <path d="M72,104 v22 a13,4.5 0 0 0 26,0 v-22"/>
+    <path d="M72,115 a13,4.5 0 0 0 26,0"/>
+  </g>
+
+  <!-- analytics: bar chart -->
+  <g fill="#ffffff">
+    <rect x="301" y="116" width="7" height="12" rx="1"/>
+    <rect x="311.5" y="108" width="7" height="20" rx="1"/>
+    <rect x="322" y="101" width="7" height="27" rx="1"/>
+  </g>
+
+  <!-- strategy: checklist -->
+  <g fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="185,325 189,329 196,321"/>
+    <line x1="202" y1="325" x2="216" y2="325"/>
+    <polyline points="185,342 189,346 196,338"/>
+    <line x1="202" y1="342" x2="216" y2="342"/>
+  </g>
 </svg>
