@@ -1,0 +1,17 @@
+{% assign footer = site.data.footer %}
+{% capture year_html %}<span data-current-year>{{ site.time | date: '%Y' }}</span>{% endcapture %}
+{% assign year_marker = '{year}' %}
+<footer class="site-footer">
+  <div class="container">
+    {% if footer.copyright %}
+    <p class="site-footer__copyright">{{ footer.copyright | replace: year_marker, year_html }}</p>
+    {% endif %}
+    {% if footer.links %}
+    <ul class="site-footer__links">
+      {% for link in footer.links %}
+      <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </div>
+</footer>

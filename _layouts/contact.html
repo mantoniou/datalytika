@@ -1,0 +1,24 @@
+---
+layout: default
+---
+{% assign contact = site.data.contact %}
+{% include page-title.html title=page.title %}
+
+<section class="contact">
+  <div class="container container--narrow">
+    <p class="contact__intro">
+      {{ page.intro }}
+      <a href="mailto:{{ contact.email }}">{{ contact.email }}</a>
+    </p>
+    {% if contact.button_label %}
+    <p class="contact__action">
+      <a class="button button--black" href="mailto:{{ contact.email }}">{{ contact.button_label }}</a>
+    </p>
+    {% endif %}
+
+    {% assign body = content | strip %}
+    {% if body != "" %}
+    <div class="prose contact__extra">{{ content }}</div>
+    {% endif %}
+  </div>
+</section>

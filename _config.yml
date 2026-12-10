@@ -1,0 +1,29 @@
+# Site settings
+# The title is also the logo text in the header.
+title: Datalytika
+description: "We deliver innovative AI and analytics products and services that address real-world business challenges"
+lang: en
+
+# Web address settings (filled in when the site is published on GitHub Pages)
+#   - username.github.io/repo-name  ->  baseurl: "/repo-name"
+#   - custom domain or username.github.io  ->  baseurl: ""
+url: ""
+baseurl: "/datalytika"
+
+# No ready-made theme: the site uses its own design (assets/css/style.css).
+# Without this line GitHub Pages applies its default "Primer" theme,
+# whose stylesheet overwrites ours.
+theme: null
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - reference/
+  - README.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .bundle/

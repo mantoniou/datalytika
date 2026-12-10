@@ -1,0 +1,28 @@
+---
+layout: default
+---
+{% include page-title.html title=page.title %}
+
+{% for service in site.data.services %}
+{% assign is_alt = forloop.index | modulo: 2 %}
+<section class="service{% if is_alt == 0 %} section--alt{% endif %}" aria-labelledby="service-{{ forloop.index }}">
+  <div class="container split">
+    <div class="split__text prose">
+      <h2 id="service-{{ forloop.index }}" class="service__title">{{ service.title }}</h2>
+      {{ service.text | markdownify }}
+    </div>
+    {% if service.image %}
+    <div class="split__media">
+      <img class="service__image" src="{{ service.image | relative_url }}" alt="{{ service.image_alt }}" width="400" height="400" loading="lazy">
+    </div>
+    {% endif %}
+  </div>
+</section>
+{% endfor %}
+
+{% assign body = content | strip %}
+{% if body != "" %}
+<section class="section">
+  <div class="container container--narrow prose">{{ content }}</div>
+</section>
+{% endif %}

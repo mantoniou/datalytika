@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="435" height="470" viewBox="0 0 435 470" role="img" aria-label="Placeholder – Foresight tile">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a145c"/><stop offset="1" stop-color="#c0467e"/></linearGradient></defs>
+  <rect width="435" height="470" fill="url(#g)"/>
+  <text x="50%" y="404" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#ffffff" fill-opacity="0.75">Placeholder – Foresight tile</text>
+</svg>

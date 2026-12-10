@@ -1,0 +1,10 @@
+# Menu items in the header, in order.
+# "url" is the page address; keep the slashes.
+- title: "Home"
+  url: "/"
+- title: "Products"
+  url: "/products/"
+- title: "Services"
+  url: "/services/"
+- title: "Contact"
+  url: "/contact/"
