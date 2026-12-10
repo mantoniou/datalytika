@@ -72,20 +72,25 @@ Open `_data/products.yml`, copy a whole product block (from `- id:` down to its 
   button_url: "/contact/"
 ```
 
-## Replacing the placeholder images
+## Changing an image
 
-The real pictures from the old site could not be copied, so the site currently shows **placeholders**. Put your real image files in `assets/images/`, then either:
+All pictures are in `assets/images/`. To swap one, either:
 
-- give the new file **exactly the same name** as the placeholder it replaces, or
-- upload it with any name and change the file name in the YAML file listed below.
+- upload the new file with **exactly the same name** (same file type, e.g. `.svg` for `.svg`), or
+- upload it with any name and change the file name in the YAML file listed below. Use this for a different file type, e.g. a `.jpg` instead of an `.svg`.
 
-| Placeholder file | Where it appears | Change the name in | Suggested size |
+| Image file | Where it appears | File name is set in | Suggested size for a replacement |
 |---|---|---|---|
-| `service-consulting-placeholder.svg` | Services – Data & AI Consulting (round) | `_data/services.yml` | square, at least 700 × 700 px |
-| `service-solutions-placeholder.svg` | Services – Custom Data, AI & Analytics Solutions (round) | `_data/services.yml` | square, at least 700 × 700 px |
-| `service-training-placeholder.svg` | Services – Professional Training & Upskilling (round) | `_data/services.yml` | square, at least 700 × 700 px |
-| `product-foresight-tile-placeholder.svg` | Products – Foresight tile at the top | `_data/products.yml` | about 870 × 940 px |
-| `product-groupify-tile-placeholder.svg` | Products – Groupify tile at the top | `_data/products.yml` | about 870 × 940 px |
+| `service-consulting.svg` | Services – Data & AI Consulting (round) | `_data/services.yml` | square, at least 700 × 700 px |
+| `service-solutions.svg` | Services – Custom Data, AI & Analytics Solutions (round) | `_data/services.yml` | square, at least 700 × 700 px |
+| `service-training.svg` | Services – Professional Training & Upskilling (round) | `_data/services.yml` | square, at least 700 × 700 px |
+| `product-foresight-tile.svg` | Products – Foresight tile at the top | `_data/products.yml` | about 870 × 940 px |
+| `product-groupify-tile.svg` | Products – Groupify tile at the top | `_data/products.yml` | about 870 × 940 px |
+| `product-foresight-screenshot.png` | Products – Foresight app screenshots | `_data/products.yml` | about 680 px wide or more |
+| `product-groupify-screenshot.png` | Products – Groupify app screenshots | `_data/products.yml` | about 680 px wide or more |
+| `favicon.svg` | Small icon in the browser tab | `_layouts/default.html` | square |
+
+Service images are cropped to a circle by the site, so keep the important part in the middle.
 
 Product tiles: the product name ("FORESIGHT", "GROUPIFY") is written on top of the picture by the site itself, so the picture should **not** contain the name.
 
