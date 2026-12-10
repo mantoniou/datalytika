@@ -1,5 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-label="Placeholder – service image 2">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8eef2"/><stop offset="1" stop-color="#3d8fb3"/></linearGradient></defs>
-  <rect width="400" height="400" fill="url(#g)"/>
-  <text x="50%" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1b1b1b" fill-opacity="0.75">Placeholder – service image 2</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-label="Analytics dashboard on a monitor, surrounded by requirements, development and deployment icons">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#082a3a"/>
+      <stop offset="1" stop-color="#1f9bb0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7fe3ff" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#7fe3ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#bg)"/>
+
+  <!-- orbit with flow arrows: requirements -> development -> deployment -->
+  <circle cx="200" cy="195" r="140" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="3 7"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-5,-6 L3,0 L-5,6" transform="translate(200,55)"/>
+    <path d="M-5,-6 L3,0 L-5,6" transform="translate(321,265) rotate(120)"/>
+    <path d="M-5,-6 L3,0 L-5,6" transform="translate(79,265) rotate(240)"/>
+  </g>
+
+  <!-- glow behind the monitor -->
+  <circle cx="200" cy="180" r="110" fill="url(#glow)"/>
+
+  <!-- monitor -->
+  <path d="M190,226 L186,248 L214,248 L210,226 Z" fill="#ffffff" fill-opacity="0.9"/>
+  <rect x="160" y="247" width="80" height="7" rx="3.5" fill="#ffffff"/>
+  <rect x="118" y="118" width="164" height="108" rx="8" fill="#062433" fill-opacity="0.55" stroke="#ffffff" stroke-width="3.5"/>
+  <g fill="#ffffff" fill-opacity="0.6">
+    <circle cx="131" cy="130" r="2.2"/><circle cx="139" cy="130" r="2.2"/><circle cx="147" cy="130" r="2.2"/>
+  </g>
+
+  <!-- line chart -->
+  <line x1="130" y1="212" x2="214" y2="212" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1.5"/>
+  <polygon points="130,200 146,188 162,193 178,172 194,178 212,154 212,212 130,212" fill="#7fe3ff" fill-opacity="0.22"/>
+  <polyline points="130,200 146,188 162,193 178,172 194,178 212,154" fill="none" stroke="#7fe3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="212" cy="154" r="3.5" fill="#ffffff"/>
+
+  <!-- donut chart -->
+  <g fill="none" stroke-width="9" transform="rotate(-90 250 182)">
+    <circle cx="250" cy="182" r="20" stroke="#ffffff" stroke-opacity="0.3"/>
+    <circle cx="250" cy="182" r="20" stroke="#7fe3ff" stroke-dasharray="55 70.66"/>
+    <circle cx="250" cy="182" r="20" stroke="#ffffff" stroke-opacity="0.9" stroke-dasharray="35 90.66" stroke-dashoffset="-55"/>
+  </g>
+  <g fill="#ffffff" fill-opacity="0.5">
+    <rect x="232" y="140" width="36" height="4" rx="2"/>
+    <rect x="232" y="212" width="24" height="4" rx="2"/>
+  </g>
+
+  <!-- badges on the orbit -->
+  <g fill="#062433" fill-opacity="0.55" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2">
+    <circle cx="85" cy="115" r="29"/>
+    <circle cx="315" cy="115" r="29"/>
+    <circle cx="200" cy="335" r="29"/>
+  </g>
+
+  <!-- requirements: clipboard -->
+  <g fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round">
+    <rect x="73" y="101" width="24" height="30" rx="3"/>
+    <line x1="78" y1="112" x2="92" y2="112"/>
+    <line x1="78" y1="119" x2="92" y2="119"/>
+    <line x1="78" y1="126" x2="87" y2="126"/>
+  </g>
+  <rect x="79" y="97" width="12" height="7" rx="2" fill="#ffffff"/>
+
+  <!-- development: code -->
+  <g fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="305,106 296,115 305,124"/>
+    <polyline points="325,106 334,115 325,124"/>
+    <line x1="318" y1="103" x2="312" y2="127"/>
+  </g>
+
+  <!-- deployment: cloud upload -->
+  <g fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M188,344 H214 A8,8 0 0 0 213,328 A11,11 0 0 0 192,326 A9,9 0 0 0 188,344 Z"/>
+    <line x1="201" y1="341" x2="201" y2="329"/>
+    <polyline points="196,334 201,329 206,334"/>
+  </g>
 </svg>
