@@ -87,7 +87,7 @@ All pictures are in `assets/images/`. To swap one, either:
 | `product-foresight-tile.svg` | Products – Foresight tile at the top | `_data/products.yml` | about 870 × 940 px |
 | `product-groupify-tile.svg` | Products – Groupify tile at the top | `_data/products.yml` | about 870 × 940 px |
 | `product-retentio-tile.svg` | Products – Retentio tile at the top | `_data/products.yml` | about 870 × 940 px |
-| `product-retentio-screenshot-placeholder.svg` | Products – Retentio app screenshots (**placeholder – replace with a real screenshot**) | `_data/products.yml` | about 680 px wide or more |
+| `product-retentio-screenshot.png` | Products – Retentio app screenshots | `_data/products.yml` | about 680 px wide or more |
 | `product-foresight-screenshot.png` | Products – Foresight app screenshots | `_data/products.yml` | about 680 px wide or more |
 | `product-groupify-screenshot.png` | Products – Groupify app screenshots | `_data/products.yml` | about 680 px wide or more |
 | `favicon.svg` | Small icon in the browser tab | `_layouts/default.html` | square |

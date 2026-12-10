@@ -134,7 +134,7 @@
   tile_image: "/assets/images/product-retentio-tile.svg"
   tile_alt: "Bar chart of churn probabilities per customer, with at-risk customers above a threshold line, and the text Churn Prediction"
   heading: "Retentio – Predict Customer Churn Before It Happens"
-  screenshot: "/assets/images/product-retentio-screenshot-placeholder.svg"
+  screenshot: "/assets/images/product-retentio-screenshot.png"
   screenshot_alt: "Screenshots of the Retentio application"
 
   intro_heading: "Know which customers are about to leave – and act in time"
