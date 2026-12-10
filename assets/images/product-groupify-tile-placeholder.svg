@@ -1,5 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="435" height="470" viewBox="0 0 435 470" role="img" aria-label="Placeholder – Groupify tile">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#020a08"/><stop offset="1" stop-color="#0f5a4a"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="435" height="470" viewBox="0 0 435 470" role="img" aria-label="Scatter plot with three colour-coded clusters and the text Automated Segmentation">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020a08"/>
+      <stop offset="1" stop-color="#0f5a4a"/>
+    </linearGradient>
+  </defs>
+
   <rect width="435" height="470" fill="url(#g)"/>
-  <text x="50%" y="404" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#ffffff" fill-opacity="0.75">Placeholder – Groupify tile</text>
+
+  <!-- Logo: clustering / segmentation -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- axes -->
+    <polyline points="112,62 112,176 326,176" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2"/>
+
+    <!-- cluster outlines -->
+    <ellipse cx="161" cy="140" rx="32" ry="23" stroke="#5ef2c4" stroke-opacity="0.8" stroke-width="2" stroke-dasharray="5 5" fill="#5ef2c4" fill-opacity="0.08"/>
+    <ellipse cx="213" cy="92" rx="32" ry="23" stroke="#ffd166" stroke-opacity="0.8" stroke-width="2" stroke-dasharray="5 5" fill="#ffd166" fill-opacity="0.08"/>
+    <ellipse cx="282" cy="139" rx="32" ry="23" stroke="#c39bff" stroke-opacity="0.8" stroke-width="2" stroke-dasharray="5 5" fill="#c39bff" fill-opacity="0.08"/>
+
+    <!-- links from each centre to its members -->
+    <g stroke-width="1.2" stroke-opacity="0.45">
+      <g stroke="#5ef2c4">
+        <line x1="161" y1="140" x2="147" y2="131"/><line x1="161" y1="140" x2="158" y2="153"/>
+        <line x1="161" y1="140" x2="173" y2="134"/><line x1="161" y1="140" x2="145" y2="148"/>
+        <line x1="161" y1="140" x2="177" y2="150"/><line x1="161" y1="140" x2="163" y2="125"/>
+      </g>
+      <g stroke="#ffd166">
+        <line x1="213" y1="92" x2="200" y2="84"/><line x1="213" y1="92" x2="215" y2="78"/>
+        <line x1="213" y1="92" x2="228" y2="88"/><line x1="213" y1="92" x2="203" y2="102"/>
+        <line x1="213" y1="92" x2="224" y2="104"/><line x1="213" y1="92" x2="196" y2="94"/>
+      </g>
+      <g stroke="#c39bff">
+        <line x1="282" y1="139" x2="268" y2="131"/><line x1="282" y1="139" x2="285" y2="125"/>
+        <line x1="282" y1="139" x2="298" y2="137"/><line x1="282" y1="139" x2="275" y2="152"/>
+        <line x1="282" y1="139" x2="293" y2="151"/><line x1="282" y1="139" x2="265" y2="144"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- data points -->
+  <g fill="#5ef2c4">
+    <circle cx="147" cy="131" r="3.5"/><circle cx="158" cy="153" r="3.5"/><circle cx="173" cy="134" r="3.5"/>
+    <circle cx="145" cy="148" r="3.5"/><circle cx="177" cy="150" r="3.5"/><circle cx="163" cy="125" r="3.5"/>
+  </g>
+  <g fill="#ffd166">
+    <circle cx="200" cy="84" r="3.5"/><circle cx="215" cy="78" r="3.5"/><circle cx="228" cy="88" r="3.5"/>
+    <circle cx="203" cy="102" r="3.5"/><circle cx="224" cy="104" r="3.5"/><circle cx="196" cy="94" r="3.5"/>
+  </g>
+  <g fill="#c39bff">
+    <circle cx="268" cy="131" r="3.5"/><circle cx="285" cy="125" r="3.5"/><circle cx="298" cy="137" r="3.5"/>
+    <circle cx="275" cy="152" r="3.5"/><circle cx="293" cy="151" r="3.5"/><circle cx="265" cy="144" r="3.5"/>
+  </g>
+
+  <!-- cluster centres -->
+  <circle cx="161" cy="140" r="5.5" fill="#5ef2c4" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="213" cy="92" r="5.5" fill="#ffd166" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="282" cy="139" r="5.5" fill="#c39bff" stroke="#ffffff" stroke-width="2"/>
+
+  <!-- tagline -->
+  <line x1="187" y1="300" x2="248" y2="300" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/>
+  <text x="217.5" y="338" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="1.5" fill="#ffffff" fill-opacity="0.92">Automated Segmentation</text>
 </svg>
