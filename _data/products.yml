@@ -1,0 +1,130 @@
+# Products shown on the Products page, in order.
+# Each product gets a picture tile at the top of the page and its own section below.
+# To add a product, copy a whole block (from "- id:" to the end of its "button_url")
+# and paste it at the bottom. "id" must be one word, lowercase, no spaces.
+# Any part you leave out (for example "steps") is simply not shown.
+# Text fields can use Markdown: **bold text**, and an empty line starts a new paragraph.
+
+- id: "foresight"
+  name: "Foresight"
+  tile_image: "/assets/images/product-foresight-tile-placeholder.svg"
+  tile_alt: "Foresight product artwork"
+  heading: "Foresight – Accurate Forecasting for Your Business"
+  screenshot: "/assets/images/product-foresight-screenshot-placeholder.svg"
+  screenshot_alt: "Screenshots of the Foresight application"
+
+  intro_heading: "Unlock the power of AI-driven time series forecasting with Foresight"
+  intro: |
+    The go-to solution for businesses seeking reliable, accurate, and actionable predictions for any key performance indicator (KPI).
+
+  what_heading: "What is Foresight?"
+  what: |
+    **Foresight** is an innovative AI tool that empowers businesses to make informed, data-driven decisions. Whether you're forecasting sales, inventory, or operational KPIs, Foresight delivers precise time series predictions using state-of-the-art algorithmic forecasting technology.
+
+    With our intuitive, easy-to-use platform, you can effortlessly generate accurate forecasts that help you stay ahead of the curve, all at an affordable price.
+
+  why_heading: "Why Choose Foresight?"
+  features:
+    - title: "Accurate Forecasting with AI:"
+      text: "Our cutting-edge algorithms ensures your forecasts are based on the most advanced time series models, delivering top-tier accuracy that rivals the most expensive solutions on the market."
+    - title: "User-Friendly Interface:"
+      text: "We believe powerful technology should be accessible to everyone. Foresight’s intuitive interface allows even non-technical users to generate forecasts in just a few clicks, minimizing learning curves and maximizing efficiency."
+    - title: "Flexible KPI Forecasting:"
+      text: "Need to forecast revenue, sales, or operational metrics? Foresight can handle any KPI you throw at it, giving you the flexibility to predict and plan across multiple business areas."
+    - title: "Advanced KPI Filtering:"
+      text: "Foresight allows you to easily filter KPIs by various categories such as department, region, or product line. This feature helps you focus on the specific metrics that matter most to your business, enabling more tailored and precise forecasting."
+    - title: "Anomaly Detection for Outliers:"
+      text: "Using advanced AI-driven anomaly detection, the tool can automatically identify and handle extreme outliers in your data. This ensures your forecasts remain robust and reliable, even when unexpected deviations occur, helping you stay ahead of potential disruptions."
+    - title: "AI-Driven Insights:"
+      text: "With Foresight’s AI-powered assistance, you'll receive actionable interpretations of your forecasting results, helping you make informed decisions and uncover trends or insights tailored to your business needs."
+    - title: "Easy Export of Results:"
+      text: "Exporting your forecasts is simple with easy options to save results in Excel for further analysis or download plots as PNG files. This ensures you can seamlessly incorporate both data and visuals into your reports and presentations."
+
+  how_heading: "How Foresight Works"
+  steps:
+    - title: "Input Your Data:"
+      text: "Easily upload historical data related to the KPI you want to forecast. Foresight’s platform supports multiple file formats, making it simple to get started."
+    - title: "Generate Predictions:"
+      text: "Let our automated algorithm analyze the data and generate accurate time series forecasts. In just a few seconds, you'll have the information you need to make data-driven decisions."
+    - title: "Actionable Insights:"
+      text: "Use the forecasted data with the help of the AI assistant, to plan and optimize your business strategy. Whether you’re managing inventory, planning budgets, or tracking performance, Foresight provides the insights you need."
+
+  benefits_heading: "Benefits"
+  benefits:
+    - title: "Enhance Productivity:"
+      text: "Streamline your data analysis process to quickly uncover meaningful insights."
+    - title: "Optimize Time and Resources:"
+      text: "Leave the complex task of adjusting cluster numbers and parameters to AI, so you can focus on what matters most."
+    - title: "Flexible and Scalable:"
+      text: "Whether your dataset is small or large, Groupify adapts to your needs, providing precise and reliable clustering results."
+    - title: "Cost-Effective:"
+      text: "Enjoy advanced clustering features without breaking the bank, tailored to fit your budget."
+
+  cta_heading: "Have questions or want a free trial?"
+  cta_text: |
+    Our team is here to help! If you have any questions about how Foresight works or how it can benefit your business, please feel free to reach out to us.
+
+    **Contact us** for more information, book a demo or arrange a free trial.
+  button_label: "Contact us"
+  button_url: "/contact/"
+
+- id: "groupify"
+  name: "Groupify"
+  tile_image: "/assets/images/product-groupify-tile-placeholder.svg"
+  tile_alt: "Groupify product artwork"
+  heading: "Groupify – Smart Automated Segmentation for Your Data"
+  screenshot: "/assets/images/product-groupify-screenshot-placeholder.svg"
+  screenshot_alt: "Screenshots of the Groupify application"
+
+  intro_heading: "Advanced Automated Clustering Solutions for Your Data"
+  intro: |
+    **Discover the power of AI-driven clustering** with Groupify, your go-to tool for automatically identifying optimal clusters in any dataset. Groupify helps businesses of all sizes, simplify complex data and find meaningful patterns quickly and easily.
+
+  what_heading: "What is Groupify?"
+  what: |
+    Groupify is an advanced AI-powered clustering tool designed to make data segmentation a breeze. Whether you're segmenting customer data, grouping products, or analyzing any large dataset, Groupify's automated clustering algorithm will **determine the optimal number of clusters** based on the underlying data – ensuring you get actionable insights without the guesswork.
+
+    With its easy-to-use interface and affordable pricing, Groupify brings the power of data science to your fingertips, no matter your technical expertise.
+
+  why_heading: "Why Choose Groupify?"
+  features:
+    - title: "Optimized Clustering with AI:"
+      text: "No more manual tuning or complex settings – Groupify’s AI-based algorithm automatically finds the ideal number of clusters for your data, ensuring precise, meaningful segmentation every time."
+    - title: "Intuitive User Experience:"
+      text: "You don’t need to be a data scientist to use Groupify. Our streamlined interface is designed for simplicity, making it easy to upload data, configure settings, and generate cluster groupings in just a few clicks."
+    - title: "Applicable Across Industries:"
+      text: "Whether you're working with customer demographics, financial data, product groupings, or any other type of dataset, Groupify adapts to your needs, delivering fast, accurate clustering results."
+    - title: "Advanced Filtering:"
+      text: "Easily filter your datasets by various categories such as department, region, or product line. This feature helps you focus on the specific data that matter most to your business, enabling more tailored and precise segmentation."
+    - title: "AI-Driven Insights:"
+      text: "With Groupify’s AI-powered assistance, you'll receive actionable interpretations of your clustering results, helping you make informed decisions and uncover trends or insights tailored to your business needs."
+    - title: "Easy Export of Results:"
+      text: "Exporting your forecasts is simple with easy options to save results in Excel for further analysis or download plots as PNG files. This ensures you can seamlessly incorporate both data and visuals into your reports and presentations."
+
+  how_heading: "How Groupify Works"
+  steps:
+    - title: "Upload Your Data:"
+      text: "Get started by uploading your dataset directly into Groupify’s platform. Groupify supports a variety of file formats, making it easy to work with data from multiple sources."
+    - title: "Automated Clustering:"
+      text: "Let our powerful AI analyze your data and automatically determine the optimal number of clusters, saving you time and effort while ensuring accurate results."
+    - title: "Interpret and Act:"
+      text: "Review the generated clusters with the help of the AI assistant and gain insights that can help improve decision-making, enhance marketing strategies, and streamline operations."
+
+  benefits_heading: "Benefits"
+  benefits:
+    - title: "Save Time and Resources:"
+      text: "Let AI handle the heavy lifting, freeing you from manually adjusting cluster numbers or parameters."
+    - title: "Boost Efficiency:"
+      text: "Simplify your data analysis and get to actionable insights faster."
+    - title: "Affordable Pricing:"
+      text: "Get top-tier clustering capabilities at an affordable price, designed to fit your budget."
+    - title: "Scalable Solution:"
+      text: "No matter the size or complexity of your dataset, Groupify scales with your needs to deliver accurate clustering results."
+
+  cta_heading: "Have questions or want a free trial?"
+  cta_text: |
+    Our team is here to help! If you have any questions about how Groupify works or how it can benefit your business, please feel free to reach out to us.
+
+    **Contact us** for more information, book a demo or arrange a free trial.
+  button_label: "Contact us"
+  button_url: "/contact/"

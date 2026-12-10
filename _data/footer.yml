@@ -1,0 +1,3 @@
+# Footer text.
+# {year} is replaced automatically with the current year.
+copyright: "Copyright © {year} datalytika - All Rights Reserved."

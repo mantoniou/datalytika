@@ -1,0 +1,80 @@
+---
+layout: default
+---
+<h1 class="visually-hidden">{{ page.title }}</h1>
+
+<section class="product-tiles" aria-label="{{ page.title }}">
+  <div class="container product-tiles__grid">
+    {% for product in site.data.products %}
+    <a class="product-tile" href="#{{ product.id }}">
+      <img src="{{ product.tile_image | relative_url }}" alt="{{ product.tile_alt }}" width="435" height="470">
+      <span class="product-tile__name">{{ product.name }}</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+{% for product in site.data.products %}
+{% assign is_alt = forloop.index | modulo: 2 %}
+<section class="product{% if is_alt == 1 %} section--alt{% endif %}" id="{{ product.id }}" aria-labelledby="{{ product.id }}-title">
+  <div class="container">
+    <h2 id="{{ product.id }}-title" class="section-title">{{ product.heading }}</h2>
+
+    <div class="split split--media-left">
+      {% if product.screenshot %}
+      <div class="split__media">
+        <img class="product__screenshot" src="{{ product.screenshot | relative_url }}" alt="{{ product.screenshot_alt }}" width="600" height="340" loading="lazy">
+      </div>
+      {% endif %}
+
+      <div class="split__text prose product__body">
+        {% if product.intro_heading %}<h3>{{ product.intro_heading }}</h3>{% endif %}
+        {{ product.intro | markdownify }}
+
+        {% if product.what_heading %}<h3>{{ product.what_heading }}</h3>{% endif %}
+        {{ product.what | markdownify }}
+
+        {% if product.features %}
+          {% if product.why_heading %}<h3>{{ product.why_heading }}</h3>{% endif %}
+          <ul class="checklist">
+            {% for item in product.features %}
+            <li><strong>{{ item.title }}</strong><br>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+
+        {% if product.steps %}
+          {% if product.how_heading %}<h3>{{ product.how_heading }}</h3>{% endif %}
+          <ol class="steps">
+            {% for item in product.steps %}
+            <li><strong>{{ item.title }}</strong><br>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+            {% endfor %}
+          </ol>
+        {% endif %}
+
+        {% if product.benefits %}
+          {% if product.benefits_heading %}<h3>{{ product.benefits_heading }}</h3>{% endif %}
+          <ul class="benefits">
+            {% for item in product.benefits %}
+            <li><strong>{{ item.title }}</strong> {{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+
+        {% if product.cta_heading %}<h3>{{ product.cta_heading }}</h3>{% endif %}
+        {{ product.cta_text | markdownify }}
+        {% if product.button_label %}
+        <p><a class="button" href="{{ product.button_url | relative_url }}">{{ product.button_label }}</a></p>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+{% endfor %}
+
+{% assign body = content | strip %}
+{% if body != "" %}
+<section class="section">
+  <div class="container container--narrow prose">{{ content }}</div>
+</section>
+{% endif %}

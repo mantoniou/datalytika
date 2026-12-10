@@ -1,0 +1,7 @@
+<article class="card">
+  <h2 class="card__title">{{ include.title }}</h2>
+  <div class="card__text">{{ include.text | markdownify }}</div>
+  {% if include.button_label and include.url %}
+  <a class="button" href="{{ include.url | relative_url }}">{{ include.button_label }}</a>
+  {% endif %}
+</article>

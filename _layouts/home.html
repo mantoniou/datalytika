@@ -1,0 +1,21 @@
+---
+layout: default
+---
+{% include hero.html title=page.hero.title subtitle=page.hero.subtitle %}
+
+{% if page.columns %}
+<section class="section">
+  <div class="container cards">
+    {% for column in page.columns %}
+      {% include card.html title=column.title text=column.text button_label=column.button_label url=column.url %}
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% assign body = content | strip %}
+{% if body != "" %}
+<section class="section">
+  <div class="container container--narrow prose">{{ content }}</div>
+</section>
+{% endif %}
