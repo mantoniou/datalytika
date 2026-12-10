@@ -7,7 +7,7 @@ lang: en
 # Web address settings (filled in when the site is published on GitHub Pages)
 #   - username.github.io/repo-name  ->  baseurl: "/repo-name"
 #   - custom domain or username.github.io  ->  baseurl: ""
-url: ""
+url: "https://mantoniou.github.io"
 baseurl: "/datalytika"
 
 # No ready-made theme: the site uses its own design (assets/css/style.css).
