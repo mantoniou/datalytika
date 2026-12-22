@@ -7,8 +7,8 @@ lang: en
 # Web address settings (filled in when the site is published on GitHub Pages)
 #   - username.github.io/repo-name  ->  baseurl: "/repo-name"
 #   - custom domain or username.github.io  ->  baseurl: ""
-url: "https://mantoniou.github.io"
-baseurl: "/datalytika"
+url: "https://www.datalytika.co"
+baseurl: ""
 
 # No ready-made theme: the site uses its own design (assets/css/style.css).
 # Without this line GitHub Pages applies its default "Primer" theme,
