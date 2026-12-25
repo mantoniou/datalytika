@@ -13,59 +13,33 @@
   screenshot: "/assets/images/product-foresight-screenshot.png"
   screenshot_alt: "Screenshots of the Foresight application"
 
-  intro_heading: "Unlock the power of AI-driven time series forecasting with Foresight"
+  intro_heading: "What will happen next?"
   intro: |
-    The go-to solution for businesses seeking reliable, accurate, and actionable predictions for any key performance indicator (KPI).
+    **Foresight** forecasts your sales, inventory, budgets or any other key performance indicator (KPI) from your historical data. Use it to plan ahead with numbers instead of guesswork.
 
-  what_heading: "What is Foresight?"
-  what: |
-    **Foresight** is an innovative AI tool that empowers businesses to make informed, data-driven decisions. Whether you're forecasting sales, inventory, or operational KPIs, Foresight delivers precise time series predictions using state-of-the-art algorithmic forecasting technology.
-
-    With our intuitive, easy-to-use platform, you can effortlessly generate accurate forecasts that help you stay ahead of the curve, all at an affordable price.
-
-  why_heading: "Why Choose Foresight?"
+  why_heading: "Key features"
   features:
-    - title: "Accurate Forecasting with AI:"
-      text: "Our cutting-edge algorithms ensures your forecasts are based on the most advanced time series models, delivering top-tier accuracy that rivals the most expensive solutions on the market."
-    - title: "User-Friendly Interface:"
-      text: "We believe powerful technology should be accessible to everyone. Foresight’s intuitive interface allows even non-technical users to generate forecasts in just a few clicks, minimizing learning curves and maximizing efficiency."
-    - title: "Flexible KPI Forecasting:"
-      text: "Need to forecast revenue, sales, or operational metrics? Foresight can handle any KPI you throw at it, giving you the flexibility to predict and plan across multiple business areas."
-    - title: "Advanced KPI Filtering:"
-      text: "Foresight allows you to easily filter KPIs by various categories such as department, region, or product line. This feature helps you focus on the specific metrics that matter most to your business, enabling more tailored and precise forecasting."
-    - title: "Anomaly Detection for Outliers:"
-      text: "Using advanced AI-driven anomaly detection, the tool can automatically identify and handle extreme outliers in your data. This ensures your forecasts remain robust and reliable, even when unexpected deviations occur, helping you stay ahead of potential disruptions."
-    - title: "AI-Driven Insights:"
-      text: "With Foresight’s AI-powered assistance, you'll receive actionable interpretations of your forecasting results, helping you make informed decisions and uncover trends or insights tailored to your business needs."
-    - title: "Easy Export of Results:"
-      text: "Exporting your forecasts is simple with easy options to save results in Excel for further analysis or download plots as PNG files. This ensures you can seamlessly incorporate both data and visuals into your reports and presentations."
+    - title: "Any KPI:"
+      text: "Forecast revenue, demand, stock levels or operational metrics with the same tool."
+    - title: "Filters that match your business:"
+      text: "Focus on a department, region or product line and forecast exactly what you need."
+    - title: "Automatic outlier handling:"
+      text: "Foresight detects unusual values in your data and adjusts for them, so they don’t distort your forecast."
+    - title: "AI assistant:"
+      text: "Get a plain-language explanation of your results, then export them to Excel or save the charts as images."
 
-  how_heading: "How Foresight Works"
+  how_heading: "How it works"
   steps:
-    - title: "Input Your Data:"
-      text: "Easily upload historical data related to the KPI you want to forecast. Foresight’s platform supports multiple file formats, making it simple to get started."
-    - title: "Generate Predictions:"
-      text: "Let our automated algorithm analyze the data and generate accurate time series forecasts. In just a few seconds, you'll have the information you need to make data-driven decisions."
-    - title: "Actionable Insights:"
-      text: "Use the forecasted data with the help of the AI assistant, to plan and optimize your business strategy. Whether you’re managing inventory, planning budgets, or tracking performance, Foresight provides the insights you need."
+    - title: "Upload your data:"
+      text: "Provide the history of the KPI you want to forecast."
+    - title: "Generate the forecast:"
+      text: "Foresight analyzes the data and builds the forecast automatically."
+    - title: "Plan with confidence:"
+      text: "Review the results with the AI assistant and use them in your planning."
 
-  benefits_heading: "Benefits"
-  benefits:
-    - title: "Enhance Productivity:"
-      text: "Streamline your data analysis process to quickly uncover meaningful insights."
-    - title: "Optimize Time and Resources:"
-      text: "Leave the complex task of adjusting cluster numbers and parameters to AI, so you can focus on what matters most."
-    - title: "Flexible and Scalable:"
-      text: "Whether your dataset is small or large, Groupify adapts to your needs, providing precise and reliable clustering results."
-    - title: "Cost-Effective:"
-      text: "Enjoy advanced clustering features without breaking the bank, tailored to fit your budget."
-
-  cta_heading: "Have questions or want a free trial?"
   cta_text: |
-    Our team is here to help! If you have any questions about how Foresight works or how it can benefit your business, please feel free to reach out to us.
-
-    **Contact us** for more information, book a demo or arrange a free trial.
-  button_label: "Contact us"
+    Book a demo or arrange a free trial.
+  button_label: "Request a demo"
   button_url: "/contact/"
 
 - id: "groupify"
@@ -76,120 +50,70 @@
   screenshot: "/assets/images/product-groupify-screenshot.png"
   screenshot_alt: "Screenshots of the Groupify application"
 
-  intro_heading: "Advanced Automated Clustering Solutions for Your Data"
+  intro_heading: "Which groups are hidden in your data?"
   intro: |
-    **Discover the power of AI-driven clustering** with Groupify, your go-to tool for automatically identifying optimal clusters in any dataset. Groupify helps businesses of all sizes, simplify complex data and find meaningful patterns quickly and easily.
+    **Groupify** finds the natural groups in your data, such as customers with similar behavior or products with similar sales. It determines the optimal number of groups for you, with no manual tuning.
 
-  what_heading: "What is Groupify?"
-  what: |
-    Groupify is an advanced AI-powered clustering tool designed to make data segmentation a breeze. Whether you're segmenting customer data, grouping products, or analyzing any large dataset, Groupify's automated clustering algorithm will **determine the optimal number of clusters** based on the underlying data – ensuring you get actionable insights without the guesswork.
-
-    With its easy-to-use interface and affordable pricing, Groupify brings the power of data science to your fingertips, no matter your technical expertise.
-
-  why_heading: "Why Choose Groupify?"
+  why_heading: "Key features"
   features:
-    - title: "Optimized Clustering with AI:"
-      text: "No more manual tuning or complex settings – Groupify’s AI-based algorithm automatically finds the ideal number of clusters for your data, ensuring precise, meaningful segmentation every time."
-    - title: "Intuitive User Experience:"
-      text: "You don’t need to be a data scientist to use Groupify. Our streamlined interface is designed for simplicity, making it easy to upload data, configure settings, and generate cluster groupings in just a few clicks."
-    - title: "Applicable Across Industries:"
-      text: "Whether you're working with customer demographics, financial data, product groupings, or any other type of dataset, Groupify adapts to your needs, delivering fast, accurate clustering results."
-    - title: "Advanced Filtering:"
-      text: "Easily filter your datasets by various categories such as department, region, or product line. This feature helps you focus on the specific data that matter most to your business, enabling more tailored and precise segmentation."
-    - title: "AI-Driven Insights:"
-      text: "With Groupify’s AI-powered assistance, you'll receive actionable interpretations of your clustering results, helping you make informed decisions and uncover trends or insights tailored to your business needs."
-    - title: "Easy Export of Results:"
-      text: "Exporting your forecasts is simple with easy options to save results in Excel for further analysis or download plots as PNG files. This ensures you can seamlessly incorporate both data and visuals into your reports and presentations."
+    - title: "Automatic segmentation:"
+      text: "The algorithm finds the best number of groups, so you don’t have to guess."
+    - title: "Works with different kinds of data:"
+      text: "Segment customers, products, financial data and more."
+    - title: "Easy filtering:"
+      text: "Focus on a department, region or product line for more specific segments."
+    - title: "AI assistant:"
+      text: "Get a plain-language description of each group, then export your results to Excel or save the charts as images."
 
-  how_heading: "How Groupify Works"
+  how_heading: "How it works"
   steps:
-    - title: "Upload Your Data:"
-      text: "Get started by uploading your dataset directly into Groupify’s platform. Groupify supports a variety of file formats, making it easy to work with data from multiple sources."
-    - title: "Automated Clustering:"
-      text: "Let our powerful AI analyze your data and automatically determine the optimal number of clusters, saving you time and effort while ensuring accurate results."
-    - title: "Interpret and Act:"
-      text: "Review the generated clusters with the help of the AI assistant and gain insights that can help improve decision-making, enhance marketing strategies, and streamline operations."
+    - title: "Upload your data:"
+      text: "Provide the dataset you want to segment."
+    - title: "Find the groups:"
+      text: "Groupify analyzes the data and creates the segments automatically."
+    - title: "Put them to use:"
+      text: "Review the groups with the AI assistant and tailor your marketing, pricing or operations."
 
-  benefits_heading: "Benefits"
-  benefits:
-    - title: "Save Time and Resources:"
-      text: "Let AI handle the heavy lifting, freeing you from manually adjusting cluster numbers or parameters."
-    - title: "Boost Efficiency:"
-      text: "Simplify your data analysis and get to actionable insights faster."
-    - title: "Affordable Pricing:"
-      text: "Get top-tier clustering capabilities at an affordable price, designed to fit your budget."
-    - title: "Scalable Solution:"
-      text: "No matter the size or complexity of your dataset, Groupify scales with your needs to deliver accurate clustering results."
-
-  cta_heading: "Have questions or want a free trial?"
   cta_text: |
-    Our team is here to help! If you have any questions about how Groupify works or how it can benefit your business, please feel free to reach out to us.
-
-    **Contact us** for more information, book a demo or arrange a free trial.
-  button_label: "Contact us"
+    Book a demo or arrange a free trial.
+  button_label: "Request a demo"
   button_url: "/contact/"
 
 - id: "retentio"
   name: "Retentio"
   tile_image: "/assets/images/product-retentio-tile.svg"
-  tile_alt: "Bar chart of churn probabilities per customer, with at-risk customers above a threshold line, and the text Churn Prediction"
-  heading: "Retentio – Predict Customer Churn Before It Happens"
+  tile_alt: "Bar chart of churn probabilities per person, with those at risk above a threshold line, and the text Churn Prediction"
+  heading: "Retentio – Predict Churn Before It Happens"
   screenshot: "/assets/images/product-retentio-screenshot.png"
   screenshot_alt: "Screenshots of the Retentio application"
 
-  intro_heading: "Know which customers are about to leave – and act in time"
+  intro_heading: "Who is about to leave?"
   intro: |
-    **Keeping a customer costs far less than winning a new one.** Retentio uses machine learning to estimate how likely each of your customers is to leave, so you can focus your retention efforts where they matter most.
+    **Retentio** estimates how likely each person is to leave, whether they are customers, employees, subscribers or members. You see who is at risk early, so you can act in time.
 
-  what_heading: "What is Retentio?"
-  what: |
-    **Retentio** is an AI-powered churn prediction tool. Upload your customer data, choose the variables you want to use as predictors, and Retentio trains **four different classification models**, compares them with **5-fold cross-validation** and selects the one that performs best on your data.
-
-    The result is a **churn probability for every customer**, together with a clear report that describes the winning model, so you know not only who is at risk, but also how the prediction was made.
-
-  why_heading: "Why Choose Retentio?"
+  why_heading: "Key features"
   features:
-    - title: "Churn Probability for Every Customer:"
-      text: "Get a churn score between 0% and 100% for each of your clients, so you can rank them by risk and spot the ones that need attention first."
-    - title: "Four Models, One Winner:"
-      text: "Instead of relying on a single algorithm, Retentio trains four classifiers on your data and automatically picks the most accurate one. No manual model selection required."
-    - title: "Reliable 5-Fold Cross-Validation:"
-      text: "Every model is tested on five different splits of your data. This gives an honest picture of how well each model predicts churn on customers it has not seen before, and protects you from results that only look good on paper."
-    - title: "You Choose the Predictors:"
-      text: "Select the customer attributes that make sense for your business, such as tenure, contract type, usage, spending or support requests, and see how they drive the prediction."
-    - title: "Transparent Model Report:"
-      text: "A dedicated page describes the winning model and how it performed, so you can understand, trust and explain the results to your team."
-    - title: "User-Friendly Interface:"
-      text: "You don’t need to be a data scientist to use Retentio. Upload, select and train in just a few clicks."
+    - title: "Know who needs attention first:"
+      text: "Everyone gets a risk score from 0% to 100%, so you can set clear priorities."
+    - title: "Tailored to your organization:"
+      text: "Predictions are based on your own data and history, not on generic rules."
+    - title: "Predictions you can trust:"
+      text: "Retentio tests its own accuracy and shows you how reliable the results are."
+    - title: "Ready to share:"
+      text: "Download the results to Excel and pass them on to the teams who will act on them."
 
-  how_heading: "How Retentio Works"
+  how_heading: "How it works"
   steps:
-    - title: "Upload Your Customer Data:"
-      text: "Upload a file with your customers, their attributes and whether they have churned in the past."
-    - title: "Choose Your Predictors:"
-      text: "Select the variables you want Retentio to use when predicting churn."
-    - title: "Train and Compare:"
-      text: "Retentio trains four classifiers with 5-fold cross-validation and selects the best-performing model."
-    - title: "Act on the Results:"
-      text: "Review the churn probability of every customer and the report on the winning model, then target your retention actions at the customers most likely to leave."
+    - title: "Upload your data:"
+      text: "Include what you know about each person and who has left in the past."
+    - title: "Choose what matters:"
+      text: "Select the information to consider, such as tenure, contract type or activity."
+    - title: "Act on the results:"
+      text: "Review the risk scores and focus your retention efforts where they matter most."
 
-  benefits_heading: "Benefits"
-  benefits:
-    - title: "Reduce Customer Loss:"
-      text: "Identify at-risk customers early and act before they leave."
-    - title: "Spend Retention Budgets Wisely:"
-      text: "Focus offers, calls and campaigns on the customers where they will make the biggest difference."
-    - title: "Decisions You Can Explain:"
-      text: "Understand which model was chosen and how it performs, instead of relying on a black box."
-    - title: "No Data Science Team Needed:"
-      text: "Get robust, validated churn predictions without writing a single line of code."
-
-  cta_heading: "Have questions or want a free trial?"
   cta_text: |
-    Our team is here to help! If you have any questions about how Retentio works or how it can benefit your business, please feel free to reach out to us.
-
-    **Contact us** for more information, book a demo or arrange a free trial.
-  button_label: "Contact us"
+    Book a demo or arrange a free trial.
+  button_label: "Request a demo"
   button_url: "/contact/"
 
 - id: "docquest"
@@ -200,53 +124,31 @@
   screenshot: "/assets/images/product-docquest-screenshot.png"
   screenshot_alt: "Screenshot of the DocQuest application with its welcome message, suggested questions and question box"
 
-  intro_heading: "Turn your document repository into answers"
+  intro_heading: "What do your documents say?"
   intro: |
-    **The answer is often already in your documents – the hard part is finding it.** With DocQuest you upload your documents to a repository and simply start asking questions.
+    **DocQuest** answers questions using the content of your own documents. Instead of opening files one by one, you ask a question and get an answer.
 
-  what_heading: "What is DocQuest?"
-  what: |
-    **DocQuest** is an AI-powered question-answering tool for your documents. Upload a large collection of files to a repository, type a question in your own words, and DocQuest uses the content of your documents to answer it.
-
-    Instead of opening files one by one and searching for the right paragraph, you **ask a question and get an answer**.
-
-  why_heading: "Why Choose DocQuest?"
+  why_heading: "Key features"
   features:
-    - title: "Ask in Plain Language:"
-      text: "Write your question the way you would ask a colleague. There is no query language to learn and no need to guess the right keywords."
-    - title: "Answers from Your Own Documents:"
-      text: "DocQuest works with the documents you upload, so the answers are about your business and your content, not just general knowledge."
-    - title: "One Repository, Many Documents:"
-      text: "Bring your documents together in one place and put your questions to the whole collection, instead of searching through each file separately."
-    - title: "Applicable Across Industries:"
-      text: "Contracts, policies, manuals, reports or research papers: if the knowledge is written in your documents, you can ask about it."
-    - title: "User-Friendly Interface:"
-      text: "You don’t need technical expertise to use DocQuest. If you can upload a file and type a question, you are ready to start."
+    - title: "Ask in plain language:"
+      text: "Write your question the way you would ask a colleague. There are no keywords to guess."
+    - title: "Answers from your own content:"
+      text: "Responses are based on your documents, not just on general knowledge."
+    - title: "One place for all your documents:"
+      text: "Ask the whole collection at once instead of searching each file."
+    - title: "Useful in every department:"
+      text: "Works for contracts, policies, manuals, reports and research papers."
 
-  how_heading: "How DocQuest Works"
+  how_heading: "How it works"
   steps:
-    - title: "Upload Your Documents:"
-      text: "Add the documents you want to work with to your repository."
-    - title: "Ask a Question:"
+    - title: "Bring your documents together:"
+      text: "Your files are added to one repository."
+    - title: "Ask a question:"
       text: "Type what you want to know, in your own words."
-    - title: "Get Your Answer:"
-      text: "DocQuest finds the relevant information in your documents and uses it to answer your question."
+    - title: "Get your answer:"
+      text: "DocQuest finds the relevant information and uses it to answer you."
 
-  benefits_heading: "Benefits"
-  benefits:
-    - title: "Save Time:"
-      text: "Spend less time searching through files and more time using what you find."
-    - title: "Make Knowledge Accessible:"
-      text: "Help your team benefit from information that would otherwise stay buried in long documents."
-    - title: "Get Up to Speed Faster:"
-      text: "Explore an unfamiliar set of documents by asking questions, instead of reading everything from start to finish."
-    - title: "Better-Informed Decisions:"
-      text: "Bring the knowledge in your documents into your everyday decisions."
-
-  cta_heading: "Have questions or want a free trial?"
   cta_text: |
-    Our team is here to help! If you have any questions about how DocQuest works or how it can benefit your business, please feel free to reach out to us.
-
-    **Contact us** for more information, book a demo or arrange a free trial.
-  button_label: "Contact us"
+    Book a demo or arrange a free trial.
+  button_label: "Request a demo"
   button_url: "/contact/"
