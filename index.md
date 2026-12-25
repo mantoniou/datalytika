@@ -3,25 +3,30 @@
 # Edit the text between the quotes. Do not change the "layout" or "permalink" lines.
 layout: home
 permalink: /
-description: "We deliver innovative AI and analytics products and services that address real-world business challenges"
+description: "Ready-to-use AI products and expert services for customer analytics, financial analytics and document search."
 
 # Big dark banner at the top of the page
 hero:
-  title: "Unlocking Potential Through Data and AI"
-  subtitle: "We deliver innovative AI and analytics products and services that address real-world business challenges"
+  title: "AI that answers your business questions"
+  subtitle: "From smart tools to tailored solutions, we help companies put AI to work."
 
-# The three columns under the banner. "url" is the page the button opens.
-columns:
+# The two large blocks under the banner. "url" is the page the button opens.
+blocks:
   - title: "Products"
-    text: "Our AI products equip your company with the tools to tackle real-world business challenges daily, streamlining operations and enhancing overall efficiency. By leveraging cutting-edge technology, our solutions enable you to make data-driven decisions, optimize processes, and reduce manual workloads."
-    button_label: "Learn more"
+    tagline: "Use our AI"
+    text: "Ready-to-use tools that help you understand your customers, plan your finances and inventory, and get more out of your documents."
+    button_label: "Explore products"
     url: "/products/"
   - title: "Services"
-    text: "Datalytika services offer tailored solutions to help businesses overcome everyday operational challenges, optimize processes, and improve decision-making. We specialize in understanding your unique business needs and developing strategies that are not only effective but scalable as your organization grows."
-    button_label: "Learn more"
+    tagline: "Plan and build AI with us"
+    text: "We help you create your **AI strategy** and put it into practice, with expert consulting, custom solutions and hands-on training."
+    button_label: "Explore services"
     url: "/services/"
-  - title: "Contact us"
-    text: "You can find additional details on how to easily reach out to us and schedule a consultation at your convenience. We are committed to making the process as simple and seamless as possible, allowing you to connect with our team in just a few clicks."
-    button_label: "Learn more"
-    url: "/contact/"
+
+# The contact strip at the bottom of the page
+contact_strip:
+  title: "Let’s discuss your business needs"
+  text: "Tell us about your goals and we will explore how AI can support them."
+  button_label: "Contact us"
+  url: "/contact/"
 ---

@@ -12,7 +12,8 @@ This is the Datalytika website. You can change all the text yourself **without t
 | Logo text in the header | `_config.yml` | `title:` |
 | Menu (Home, Products, …) | `_data/navigation.yml` | one entry per menu item |
 | Home page – big banner heading and sentence | `index.md` | `hero:` → `title:` and `subtitle:` |
-| Home page – the three columns and their buttons | `index.md` | `columns:` |
+| Home page – the two large blocks (Products, Services) | `index.md` | `blocks:` |
+| Home page – the contact strip at the bottom | `index.md` | `contact_strip:` |
 | Services page title ("Our Services") | `services.md` | `title:` |
 | Services – each service's title, text and picture | `_data/services.yml` | one block per service |
 | Products – tiles, headings and all product text | `_data/products.yml` | one block per product |
