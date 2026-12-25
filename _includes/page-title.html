@@ -1,5 +1,8 @@
 <header class="page-title">
   <div class="container">
     <h1 class="page-title__heading">{{ include.title }}</h1>
+    {% if include.intro %}
+    <p class="page-title__intro">{{ include.intro }}</p>
+    {% endif %}
   </div>
 </header>

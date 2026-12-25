@@ -5,46 +5,38 @@
 #   - item             -> bullet list (leave an empty line before the list)
 #   empty line         -> new paragraph
 
-- title: "Data & AI Consulting"
+- title: "AI Strategy & Consulting"
   image: "/assets/images/service-consulting.svg"
   image_alt: "Light bulb with a neural network inside, surrounded by data, analytics and strategy icons"
   text: |
-    We **advise companies along their data and AI journey**. Depending on their level of maturity, companies face different challenges when introducing and applying data science, machine learning and artificial intelligence. So we'll help you answer questions like:
+    We help you create a **clear AI strategy** that fits your business goals, your data and your budget. Together we answer questions like:
 
-    - Which use cases promise the greatest value and should be implemented?
-    - What data is necessary and how should it be stored?
-    - Which technologies or providers are best suited for a specific AI project?
-    - How do structures and processes need to be adapted?
-    - How can resistance and fear towards new technologies be reduced?
+    - Where can AI bring the most value to our business?
+    - Is our data ready, and what is missing?
+    - Which technologies and providers suit us best?
+    - How do we prepare our people and processes?
 
-    **Together we analyze your challenges and find the right answers.** You can benefit from our strategic expertise and experience in the technical implementation of a wide range of AI solutions.
+    **You get a practical roadmap** with clear priorities and next steps.
 
-- title: "Custom Data, AI & Analytics Solutions"
+- title: "Custom AI & Data Solutions"
   image: "/assets/images/service-solutions.svg"
   image_alt: "Analytics dashboard on a monitor, surrounded by requirements, development and deployment icons"
   text: |
-    Our team has already implemented a wide range of **Data, AI & Analytics solutions** across various industries, giving us the expertise necessary to support you in the development, deployment, and operation of innovative data-driven projects.
+    When a ready-made tool isn’t enough, **we build one around your needs**. We support you from the first idea to launch and daily use. We can help you with:
 
-    We **provide support from initial requirements gathering through to development and deployment**. Our focus is on ensuring that our solutions not only meet your unique needs but also offer users tangible value, while being smooth to operate and maintain.
+    - **AI agents** that handle tasks and answer questions
+    - **AI workflows** that automate repetitive work
+    - **Custom web applications** designed around the way you work
+    - **Data foundations:** collecting, cleaning and structuring your data so it’s ready for AI
+    - **Analytics and dashboards** that support everyday decisions
 
-    We also assist in adapting processes and organizational structures, resolving any challenges that may arise to ensure the success of your project.
-
-    These subject areas are among our core competencies:
-
-    - Scalable Data Transformation and Integration Frameworks
-    - Performance monitoring interactive dashboards
-    - Time series Forecasting
-    - Anomaly Detection
-    - Customer Churn
-    - Clustering/Segmentation
-    - Customer lifetime value
-    - Generative AI & Large Language Models (LLMs)
-    - Recommender systems
-
-- title: "Professional Training & Upskilling"
+- title: "AI & Data Training"
   image: "/assets/images/service-training.svg"
   image_alt: "Graduation cap above an open book, linked to a network, surrounded by teaching, hands-on practice and achievement icons"
   text: |
-    In today’s data-driven world, staying ahead means mastering the latest tools, techniques, and methodologies in **analytics, data science, and artificial intelligence (AI)**. Our tailored training programs are designed to equip professionals with the skills they need to thrive in a rapidly evolving tech landscape. Whether you're an organization looking to upskill your team or an individual seeking to expand your expertise, we offer customized courses to fit your specific goals and industry requirements.
+    We help your people **use data and AI with confidence**. Courses are hands-on, based on real business examples and adapted to your team’s level, from the basics to advanced analytics, machine learning and AI. Topics include:
 
-    From foundational data analytics to advanced machine learning and AI solutions, **our hands-on approach ensures that learners not only understand concepts but can apply them to real-world challenges**. Led by experienced industry professionals, our training empowers you to harness the full potential of your data and drive meaningful, transformative insights in your field. Let us help you stay competitive with cutting-edge knowledge and practical skills that make a measurable impact.
+    - **AI essentials** for managers and business teams
+    - **Generative AI** for everyday work
+    - **Data analytics and dashboards** for better decisions
+    - **Machine learning** in practice, from raw data to working models

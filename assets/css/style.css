@@ -342,6 +342,14 @@ strong { font-weight: 600; color: var(--color-text-strong); }
   background: var(--color-divider);
 }
 
+.page-title__intro {
+  max-width: 44rem;
+  margin: var(--space-m) auto 0;
+  font-size: var(--text-hero-sub);
+  line-height: 1.45;
+  color: var(--color-heading);
+}
+
 .section-title {
   max-width: 1000px;
   margin-inline: auto;
@@ -466,13 +474,17 @@ strong { font-weight: 600; color: var(--color-text-strong); }
 .page-title + .service { padding-top: var(--space-s); }
 .service__title { margin-top: var(--space-xs); }
 .service__image {
-  width: min(100%, 340px);
+  width: min(100%, 210px);
   aspect-ratio: 1;
   object-fit: cover;
   border-radius: 50%;
 }
 @media (max-width: 899px) {
-  .service__image { width: min(70%, 260px); }
+  .service__image { width: 150px; }
+  .service .split { gap: var(--space-m); }
+}
+@media (min-width: 900px) {
+  .service .split { grid-template-columns: minmax(0, 1fr) 210px; align-items: center; }
 }
 
 /* Products */

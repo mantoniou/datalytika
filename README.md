@@ -14,7 +14,8 @@ This is the Datalytika website. You can change all the text yourself **without t
 | Home page – big banner heading and sentence | `index.md` | `hero:` → `title:` and `subtitle:` |
 | Home page – the two large blocks (Products, Services) | `index.md` | `blocks:` |
 | Home page – the contact strip at the bottom | `index.md` | `contact_strip:` |
-| Services page title ("Our Services") | `services.md` | `title:` |
+| Services page title ("Our Services") and the sentence under it | `services.md` | `title:` and `intro:` |
+| Services page – the contact strip at the bottom | `services.md` | `contact_strip:` |
 | Services – each service's title, text and picture | `_data/services.yml` | one block per service |
 | Products – tiles, headings and all product text | `_data/products.yml` | one block per product |
 | Contact page title and sentence | `contact.md` | `title:` and `intro:` |
@@ -94,9 +95,9 @@ All pictures are in `assets/images/`. To swap one, either:
 
 | Image file | Where it appears | File name is set in | Suggested size for a replacement |
 |---|---|---|---|
-| `service-consulting.svg` | Services – Data & AI Consulting (round) | `_data/services.yml` | square, at least 700 × 700 px |
-| `service-solutions.svg` | Services – Custom Data, AI & Analytics Solutions (round) | `_data/services.yml` | square, at least 700 × 700 px |
-| `service-training.svg` | Services – Professional Training & Upskilling (round) | `_data/services.yml` | square, at least 700 × 700 px |
+| `service-consulting.svg` | Services – AI Strategy & Consulting (round) | `_data/services.yml` | square, at least 700 × 700 px |
+| `service-solutions.svg` | Services – Custom AI & Data Solutions (round) | `_data/services.yml` | square, at least 700 × 700 px |
+| `service-training.svg` | Services – AI & Data Training (round) | `_data/services.yml` | square, at least 700 × 700 px |
 | `product-foresight-tile.svg` | Products – Foresight tile at the top | `_data/products.yml` | about 870 × 940 px |
 | `product-groupify-tile.svg` | Products – Groupify tile at the top | `_data/products.yml` | about 870 × 940 px |
 | `product-retentio-tile.svg` | Products – Retentio tile at the top | `_data/products.yml` | about 870 × 940 px |

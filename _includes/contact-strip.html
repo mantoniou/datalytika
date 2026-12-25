@@ -1,0 +1,11 @@
+{% if page.contact_strip %}
+<section class="contact-strip section--alt">
+  <div class="container contact-strip__inner">
+    <div>
+      <h2 class="contact-strip__title">{{ page.contact_strip.title }}</h2>
+      <p class="contact-strip__text">{{ page.contact_strip.text }}</p>
+    </div>
+    <a class="button" href="{{ page.contact_strip.url | relative_url }}">{{ page.contact_strip.button_label }}</a>
+  </div>
+</section>
+{% endif %}
