@@ -1,5 +1,86 @@
-# Contact details used on the Contact page.
+# Contact details and texts used on the Contact page.
 email: "info@datalytika.co"
 
-# Text on the button that opens the visitor's email program
+# Shown instead of the form for as long as "access_key" below is empty.
+# Text on the button that opens the visitor's email program:
 button_label: "Send us an email"
+
+# ---------------------------------------------------------------------------
+# Contact form
+# ---------------------------------------------------------------------------
+form:
+  # The key that connects the form to your inbox. Get it at https://web3forms.com
+  # (enter info@datalytika.co, the key arrives by email) and paste it between the quotes.
+  # The key is not a password: it is meant to be visible on the website.
+  # While it is empty, the live site shows only the email address, not the form.
+  access_key: "74ad2e00-1def-4c73-9484-8fa8463a31ef"
+  action: "https://api.web3forms.com/submit"
+
+  # Subject of the email you receive
+  subject: "New enquiry from the Datalytika website"
+
+  heading: "Tell us about your needs"
+  required_note: "Fields marked with * are required."
+
+  # The fields, in order. To remove one, delete its block. "name" must be one word, lowercase;
+  # keep the names "name", "email" and "message" as they are.
+  # type: text, email, tel, select (a list to choose from) or textarea (a large box).
+  # half: true puts two fields next to each other on wide screens.
+  fields:
+    - name: "name"
+      label: "Full name"
+      type: "text"
+      autocomplete: "name"
+      required: true
+      half: true
+    - name: "company"
+      label: "Company"
+      type: "text"
+      autocomplete: "organization"
+      required: false
+      half: true
+    - name: "email"
+      label: "Work email"
+      type: "email"
+      autocomplete: "email"
+      required: true
+      half: true
+    - name: "interest"
+      label: "What can we help you with?"
+      type: "select"
+      placeholder: "Please choose"
+      required: true
+      half: true
+      options:
+        - "Product demo or free trial"
+        - "Data & AI consulting"
+        - "Custom data, AI & analytics solution"
+        - "Professional training"
+        - "Something else"
+    - name: "message"
+      label: "Your message"
+      type: "textarea"
+      required: true
+
+  privacy_note: "We use your details only to reply to your enquiry. The form is delivered to us through Web3Forms."
+  submit_label: "Send enquiry"
+
+  # Messages shown after pressing the button
+  sending_message: "Sending…"
+  success_message: "Thank you! Your enquiry has been sent. We will reply by email."
+  error_message: "Sorry, your enquiry could not be sent. Please try again or email us at info@datalytika.co."
+
+# ---------------------------------------------------------------------------
+# Column next to the form
+# ---------------------------------------------------------------------------
+next_heading: "What happens next"
+next_steps:
+  - title: "We read your enquiry"
+    text: "Your message goes straight to our team."
+  - title: "We get back to you"
+    text: "We reply by email, with questions if we need more detail."
+  - title: "We discuss your needs"
+    text: "Together we look at your challenge and the best way forward."
+
+email_heading: "Prefer email?"
+email_text: "Write to us directly at"

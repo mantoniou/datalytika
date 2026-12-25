@@ -1,0 +1,36 @@
+{% assign form = include.form %}
+<form class="contact-form" action="{{ form.action }}" method="post" aria-labelledby="contact-form-title" data-contact-form
+      data-sending="{{ form.sending_message | escape }}" data-success="{{ form.success_message | escape }}" data-error="{{ form.error_message | escape }}">
+  <h2 id="contact-form-title" class="contact__heading">{{ form.heading }}</h2>
+  <p class="contact-form__note">{{ form.required_note }}</p>
+
+  <input type="hidden" name="access_key" value="{{ form.access_key | escape }}">
+  <input type="hidden" name="subject" value="{{ form.subject | escape }}">
+  {% comment %} Spam trap: people never see this box, robots tick it. {% endcomment %}
+  <input type="checkbox" name="botcheck" class="contact-form__trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+  <div class="contact-form__fields">
+    {% for field in form.fields %}
+    <div class="contact-form__field{% if field.half %} contact-form__field--half{% endif %}">
+      <label for="contact-{{ field.name }}">{{ field.label }}{% if field.required %} <span aria-hidden="true">*</span>{% endif %}</label>
+      {% case field.type %}
+      {% when "textarea" %}
+      <textarea id="contact-{{ field.name }}" name="{{ field.name }}" rows="6"{% if field.required %} required{% endif %}></textarea>
+      {% when "select" %}
+      <select id="contact-{{ field.name }}" name="{{ field.name }}"{% if field.required %} required{% endif %}>
+        <option value="">{{ field.placeholder }}</option>
+        {% for option in field.options %}
+        <option value="{{ option | escape }}">{{ option | escape }}</option>
+        {% endfor %}
+      </select>
+      {% else %}
+      <input id="contact-{{ field.name }}" type="{{ field.type }}" name="{{ field.name }}"{% if field.autocomplete %} autocomplete="{{ field.autocomplete }}"{% endif %}{% if field.required %} required{% endif %}>
+      {% endcase %}
+    </div>
+    {% endfor %}
+  </div>
+
+  {% if form.privacy_note %}<p class="contact-form__note">{{ form.privacy_note }}</p>{% endif %}
+  <button class="button button--black" type="submit">{{ form.submit_label }}</button>
+  <p class="contact-form__status" role="status" data-form-status></p>
+</form>

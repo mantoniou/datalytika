@@ -17,7 +17,9 @@ This is the Datalytika website. You can change all the text yourself **without t
 | Services – each service's title, text and picture | `_data/services.yml` | one block per service |
 | Products – tiles, headings and all product text | `_data/products.yml` | one block per product |
 | Contact page title and sentence | `contact.md` | `title:` and `intro:` |
-| Contact email address and button text | `_data/contact.yml` | `email:` and `button_label:` |
+| Contact email address | `_data/contact.yml` | `email:` (also mentioned in `error_message:`) |
+| Contact form – questions, choices, button and messages | `_data/contact.yml` | `form:` |
+| Contact page – "What happens next" and "Prefer email?" | `_data/contact.yml` | `next_steps:` and `email_text:` |
 | Footer copyright line | `_data/footer.yml` | `copyright:` (`{year}` becomes the current year) |
 | Text shown in Google search results | each page's `.md` file | `description:` |
 
@@ -72,6 +74,16 @@ Open `_data/products.yml`, copy a whole product block (from `- id:` down to its 
   button_url: "/contact/"
 ```
 
+## Switching on the contact form
+
+The form sends enquiries to your inbox through [Web3Forms](https://web3forms.com). Until you add a key, the live site shows only your email address; the form is visible only in the local preview.
+
+1. Go to https://web3forms.com, enter `info@datalytika.co` and get an access key (it arrives by email).
+2. Open `_data/contact.yml` and paste the key between the quotes of `access_key: ""`.
+3. After publishing, send yourself a test enquiry.
+
+The key is not a password; it is meant to be visible on the website.
+
 ## Changing an image
 
 All pictures are in `assets/images/`. To swap one, either:
@@ -88,13 +100,15 @@ All pictures are in `assets/images/`. To swap one, either:
 | `product-groupify-tile.svg` | Products – Groupify tile at the top | `_data/products.yml` | about 870 × 940 px |
 | `product-retentio-tile.svg` | Products – Retentio tile at the top | `_data/products.yml` | about 870 × 940 px |
 | `product-retentio-screenshot.png` | Products – Retentio app screenshots | `_data/products.yml` | about 680 px wide or more |
+| `product-docquest-tile.svg` | Products – DocQuest tile at the top | `_data/products.yml` | about 870 × 940 px |
+| `product-docquest-screenshot-placeholder.svg` | Products – DocQuest app screenshots (**placeholder**, replace with a real screenshot) | `_data/products.yml` | about 680 px wide or more |
 | `product-foresight-screenshot.png` | Products – Foresight app screenshots | `_data/products.yml` | about 680 px wide or more |
 | `product-groupify-screenshot.png` | Products – Groupify app screenshots | `_data/products.yml` | about 680 px wide or more |
 | `favicon.svg` | Small icon in the browser tab | `_layouts/default.html` | square |
 
 Service images are cropped to a circle by the site, so keep the important part in the middle.
 
-Product tiles: the product name ("FORESIGHT", "GROUPIFY", "RETENTIO") is written on top of the picture by the site itself, so the picture should **not** contain the name.
+Product tiles: the product name ("FORESIGHT", "GROUPIFY", "RETENTIO", "DOCQUEST") is written on top of the picture by the site itself, so the picture should **not** contain the name.
 
 Always update the matching `..._alt:` text as well: it describes the picture for blind visitors and search engines.
 

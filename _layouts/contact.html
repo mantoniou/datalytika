@@ -2,19 +2,37 @@
 layout: default
 ---
 {% assign contact = site.data.contact %}
+{% assign form = contact.form %}
+{% comment %} Without an access key the form cannot send, so it is shown only in the local preview. {% endcomment %}
+{% assign show_form = false %}
+{% if form.access_key and form.access_key != "" %}{% assign show_form = true %}{% endif %}
+{% if form and jekyll.environment == "development" %}{% assign show_form = true %}{% endif %}
 {% include page-title.html title=page.title %}
 
 <section class="contact">
-  <div class="container container--narrow">
-    <p class="contact__intro">
-      {{ page.intro }}
-      <a href="mailto:{{ contact.email }}">{{ contact.email }}</a>
-    </p>
-    {% if contact.button_label %}
-    <p class="contact__action">
-      <a class="button button--black" href="mailto:{{ contact.email }}">{{ contact.button_label }}</a>
-    </p>
-    {% endif %}
+  <div class="container">
+    <p class="contact__intro">{{ page.intro }}</p>
+
+    <div class="contact__grid{% unless show_form %} contact__grid--single{% endunless %}">
+      {% if show_form %}{% include contact-form.html form=form %}{% endif %}
+
+      <div class="contact__aside">
+        {% if contact.next_steps %}
+        <h2 class="contact__heading">{{ contact.next_heading }}</h2>
+        <ol class="contact__steps">
+          {% for step in contact.next_steps %}
+          <li><strong>{{ step.title }}</strong><br>{{ step.text }}</li>
+          {% endfor %}
+        </ol>
+        {% endif %}
+
+        <h2 class="contact__heading">{{ contact.email_heading }}</h2>
+        <p>{{ contact.email_text }} <a href="mailto:{{ contact.email }}">{{ contact.email }}</a></p>
+        {% unless show_form %}
+        <p><a class="button button--black" href="mailto:{{ contact.email }}">{{ contact.button_label }}</a></p>
+        {% endunless %}
+      </div>
+    </div>
 
     {% assign body = content | strip %}
     {% if body != "" %}

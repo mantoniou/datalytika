@@ -191,3 +191,62 @@
     **Contact us** for more information, book a demo or arrange a free trial.
   button_label: "Contact us"
   button_url: "/contact/"
+
+- id: "docquest"
+  name: "DocQuest"
+  tile_image: "/assets/images/product-docquest-tile.svg"
+  tile_alt: "Stack of documents with a question mark in a speech bubble and the text Document Q&A"
+  heading: "DocQuest – Ask Questions, Get Answers from Your Documents"
+  screenshot: "/assets/images/product-docquest-screenshot-placeholder.svg"
+  screenshot_alt: "Placeholder for screenshots of the DocQuest application"
+
+  intro_heading: "Turn your document repository into answers"
+  intro: |
+    **The answer is often already in your documents – the hard part is finding it.** With DocQuest you upload your documents to a repository and simply start asking questions.
+
+  what_heading: "What is DocQuest?"
+  what: |
+    **DocQuest** is an AI-powered question-answering tool for your documents. Upload a large collection of files to a repository, type a question in your own words, and DocQuest uses the content of your documents to answer it.
+
+    Instead of opening files one by one and searching for the right paragraph, you **ask a question and get an answer**.
+
+  why_heading: "Why Choose DocQuest?"
+  features:
+    - title: "Ask in Plain Language:"
+      text: "Write your question the way you would ask a colleague. There is no query language to learn and no need to guess the right keywords."
+    - title: "Answers from Your Own Documents:"
+      text: "DocQuest works with the documents you upload, so the answers are about your business and your content, not just general knowledge."
+    - title: "One Repository, Many Documents:"
+      text: "Bring your documents together in one place and put your questions to the whole collection, instead of searching through each file separately."
+    - title: "Applicable Across Industries:"
+      text: "Contracts, policies, manuals, reports or research papers: if the knowledge is written in your documents, you can ask about it."
+    - title: "User-Friendly Interface:"
+      text: "You don’t need technical expertise to use DocQuest. If you can upload a file and type a question, you are ready to start."
+
+  how_heading: "How DocQuest Works"
+  steps:
+    - title: "Upload Your Documents:"
+      text: "Add the documents you want to work with to your repository."
+    - title: "Ask a Question:"
+      text: "Type what you want to know, in your own words."
+    - title: "Get Your Answer:"
+      text: "DocQuest finds the relevant information in your documents and uses it to answer your question."
+
+  benefits_heading: "Benefits"
+  benefits:
+    - title: "Save Time:"
+      text: "Spend less time searching through files and more time using what you find."
+    - title: "Make Knowledge Accessible:"
+      text: "Help your team benefit from information that would otherwise stay buried in long documents."
+    - title: "Get Up to Speed Faster:"
+      text: "Explore an unfamiliar set of documents by asking questions, instead of reading everything from start to finish."
+    - title: "Better-Informed Decisions:"
+      text: "Bring the knowledge in your documents into your everyday decisions."
+
+  cta_heading: "Have questions or want a free trial?"
+  cta_text: |
+    Our team is here to help! If you have any questions about how DocQuest works or how it can benefit your business, please feel free to reach out to us.
+
+    **Contact us** for more information, book a demo or arrange a free trial.
+  button_label: "Contact us"
+  button_url: "/contact/"

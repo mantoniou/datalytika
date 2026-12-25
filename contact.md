@@ -1,11 +1,11 @@
 ---
 # CONTACT PAGE
-# The email address and button text are in _data/contact.yml.
+# The form, the email address and the other texts are in _data/contact.yml.
 layout: contact
 permalink: /contact/
 title: "Contact Us"
-description: "Get in touch with Datalytika by email."
+description: "Contact Datalytika about product demos, data and AI consulting, custom analytics solutions and professional training."
 
-# Sentence above the email address
-intro: "You can simply send us an email at"
+# Sentence under the page title
+intro: "Interested in one of our products, or have a data or AI challenge to solve? Tell us about it and we will get back to you."
 ---

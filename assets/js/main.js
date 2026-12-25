@@ -24,4 +24,41 @@
   document.querySelectorAll('[data-current-year]').forEach(function (el) {
     el.textContent = year;
   });
+
+  // Contact form: send in the background and show the result on the page.
+  // Without JavaScript the form still works and opens the form service's own page.
+  var form = document.querySelector('[data-contact-form]');
+  if (form && window.fetch) {
+    var status = form.querySelector('[data-form-status]');
+    var button = form.querySelector('[type="submit"]');
+    var show = function (text, isError) {
+      status.classList.toggle('is-error', !!isError);
+      status.textContent = text;
+    };
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!form.elements.access_key.value) {
+        show('Preview only: add the access_key in _data/contact.yml to send enquiries.', true);
+        return;
+      }
+      button.disabled = true;
+      show(form.dataset.sending);
+      fetch(form.action, {
+        method: 'POST',
+        headers: { Accept: 'application/json' },
+        body: new FormData(form)
+      }).then(function (response) {
+        return response.json().then(function (result) {
+          if (!response.ok || !result.success) throw new Error('Not sent');
+        });
+      }).then(function () {
+        form.reset();
+        show(form.dataset.success);
+      }).catch(function () {
+        show(form.dataset.error, true);
+      }).then(function () {
+        button.disabled = false;
+      });
+    });
+  }
 })();

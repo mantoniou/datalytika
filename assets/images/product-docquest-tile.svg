@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="435" height="470" viewBox="0 0 435 470" role="img" aria-label="Stack of documents with a question mark in a speech bubble and the text Document Q&amp;A">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a1206"/>
+      <stop offset="1" stop-color="#c26a1c"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="435" height="470" fill="url(#g)"/>
+
+  <!-- Logo: a repository of documents that answers questions -->
+  <!-- documents at the back of the stack -->
+  <g stroke="#ffffff" stroke-width="2" stroke-linejoin="round" fill="#ffffff">
+    <rect x="152" y="58" width="82" height="106" rx="5" fill-opacity="0.12" stroke-opacity="0.45"/>
+    <rect x="138" y="68" width="82" height="106" rx="5" fill-opacity="0.22" stroke-opacity="0.65"/>
+  </g>
+
+  <!-- front document with a folded corner -->
+  <path d="M129,78 H184 L206,100 V179 a5,5 0 0 1 -5,5 H129 a5,5 0 0 1 -5,-5 V83 a5,5 0 0 1 5,-5 z" fill="#ffffff"/>
+  <path d="M184,78 V95 a5,5 0 0 0 5,5 H206 z" fill="#e3b48c"/>
+
+  <!-- text lines; the highlighted one is the passage that holds the answer -->
+  <g stroke="#b9805a" stroke-width="4" stroke-linecap="round">
+    <line x1="138" y1="100" x2="170" y2="100"/>
+    <line x1="138" y1="115" x2="190" y2="115"/>
+    <line x1="138" y1="151" x2="190" y2="151"/>
+    <line x1="138" y1="166" x2="174" y2="166"/>
+  </g>
+  <rect x="133" y="125" width="64" height="16" rx="3" fill="#7fe3ff"/>
+  <line x1="138" y1="133" x2="190" y2="133" stroke="#1d5a70" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- link from the passage to the question -->
+  <line x1="201" y1="133" x2="232" y2="133" stroke="#7fe3ff" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 8"/>
+
+  <!-- question bubble -->
+  <path d="M252,74 H306 a14,14 0 0 1 14,14 V132 a14,14 0 0 1 -14,14 H272 L252,164 V146 a14,14 0 0 1 -14,-14 V88 a14,14 0 0 1 14,-14 z" fill="#7fe3ff"/>
+  <path d="M267,101 a12,12 0 1 1 18,10.4 c-4,2.4 -6,4.6 -6,9.6" fill="none" stroke="#3a1206" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="279" cy="132" r="4" fill="#3a1206"/>
+
+  <!-- tagline -->
+  <line x1="187" y1="300" x2="248" y2="300" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/>
+  <text x="217.5" y="338" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="1.5" fill="#ffffff" fill-opacity="0.92">Document Q&amp;A</text>
+</svg>
