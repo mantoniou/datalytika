@@ -98,7 +98,7 @@
     - title: "Tailored to your organization:"
       text: "Predictions are based on your own data and history, not on generic rules."
     - title: "Predictions you can trust:"
-      text: "Retentio tests its own accuracy and shows you how reliable the results are."
+      text: "You get a **full analysis of your data and the model’s performance**, so you know how reliable the results are."
     - title: "Ready to share:"
       text: "Download the results to Excel and pass them on to the teams who will act on them."
 
@@ -134,10 +134,12 @@
       text: "Write your question the way you would ask a colleague. There are no keywords to guess."
     - title: "Answers from your own content:"
       text: "Responses are based on your documents, not just on general knowledge."
+    - title: "Secure on Microsoft Azure:"
+      text: "Your documents and the AI model that answers your questions are securely hosted on **Microsoft Azure**."
     - title: "One place for all your documents:"
       text: "Ask the whole collection at once instead of searching each file."
     - title: "Useful in every department:"
-      text: "Works for contracts, policies, manuals, reports and research papers."
+      text: "Works for contracts, policies, manuals, reports, company presentations and more."
 
   how_heading: "How it works"
   steps:
