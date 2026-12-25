@@ -198,7 +198,7 @@
   tile_alt: "Stack of documents with a question mark in a speech bubble and the text Document Q&A"
   heading: "DocQuest – Ask Questions, Get Answers from Your Documents"
   screenshot: "/assets/images/product-docquest-screenshot.png"
-  screenshot_alt: "Screenshot of the DocQuest application answering a question about uploaded documents"
+  screenshot_alt: "Screenshot of the DocQuest application with its welcome message, suggested questions and question box"
 
   intro_heading: "Turn your document repository into answers"
   intro: |
