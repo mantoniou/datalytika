@@ -101,7 +101,7 @@ All pictures are in `assets/images/`. To swap one, either:
 | `product-retentio-tile.svg` | Products – Retentio tile at the top | `_data/products.yml` | about 870 × 940 px |
 | `product-retentio-screenshot.png` | Products – Retentio app screenshots | `_data/products.yml` | about 680 px wide or more |
 | `product-docquest-tile.svg` | Products – DocQuest tile at the top | `_data/products.yml` | about 870 × 940 px |
-| `product-docquest-screenshot-placeholder.svg` | Products – DocQuest app screenshots (**placeholder**, replace with a real screenshot) | `_data/products.yml` | about 680 px wide or more |
+| `product-docquest-screenshot.png` | Products – DocQuest app screenshots | `_data/products.yml` | about 680 px wide or more |
 | `product-foresight-screenshot.png` | Products – Foresight app screenshots | `_data/products.yml` | about 680 px wide or more |
 | `product-groupify-screenshot.png` | Products – Groupify app screenshots | `_data/products.yml` | about 680 px wide or more |
 | `favicon.svg` | Small icon in the browser tab | `_layouts/default.html` | square |

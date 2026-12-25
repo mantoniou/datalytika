@@ -60,7 +60,7 @@ form:
     - name: "message"
       label: "Your message"
       type: "textarea"
-      required: true
+      required: false
 
   privacy_note: "We use your details only to reply to your enquiry. The form is delivered to us through Web3Forms."
   submit_label: "Send enquiry"

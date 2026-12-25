@@ -197,8 +197,8 @@
   tile_image: "/assets/images/product-docquest-tile.svg"
   tile_alt: "Stack of documents with a question mark in a speech bubble and the text Document Q&A"
   heading: "DocQuest – Ask Questions, Get Answers from Your Documents"
-  screenshot: "/assets/images/product-docquest-screenshot-placeholder.svg"
-  screenshot_alt: "Placeholder for screenshots of the DocQuest application"
+  screenshot: "/assets/images/product-docquest-screenshot.png"
+  screenshot_alt: "Screenshot of the DocQuest application answering a question about uploaded documents"
 
   intro_heading: "Turn your document repository into answers"
   intro: |
