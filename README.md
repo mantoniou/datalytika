@@ -19,6 +19,7 @@ This is the Datalytika website. You can change all the text yourself **without t
 | Services page – the contact strip at the bottom | `services.md` | `contact_strip:` |
 | Services – each service's title, text and picture | `_data/services.yml` | one block per service |
 | Products – tiles, headings and all product text | `_data/products.yml` | one block per product |
+| Products – boxed "optional service" note | `_data/products.yml` | `extra_service:` in each product |
 | Contact page title and sentence | `contact.md` | `title:` and `intro:` |
 | Contact email address | `_data/contact.yml` | `email:` (also mentioned in `error_message:`) |
 | Contact form – questions, choices, button and messages | `_data/contact.yml` | `form:` |

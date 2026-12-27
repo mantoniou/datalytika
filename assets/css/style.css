@@ -551,6 +551,16 @@ strong { font-weight: 600; color: var(--color-text-strong); }
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
 }
 .product__body { font-size: 1rem; }
+.product__extra {
+  margin-block: var(--space-l);
+  padding: var(--space-s) var(--space-m);
+  border: 1px solid var(--color-divider);
+  border-left: 4px solid var(--color-button);
+  border-radius: var(--radius);
+  background: var(--color-bg-alt);
+}
+.section--alt .product__extra { background: var(--color-bg); }
+.product__extra > :last-child { margin-bottom: 0; }
 
 .checklist,
 .prose .checklist { list-style: none; padding-left: 0; }

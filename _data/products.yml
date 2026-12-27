@@ -3,6 +3,7 @@
 # To add a product, copy a whole block (from "- id:" to the end of its "button_url")
 # and paste it at the bottom. "id" must be one word, lowercase, no spaces.
 # Any part you leave out (for example "steps") is simply not shown.
+# "extra_service" is the boxed note above "How it works". Delete it for a product that does not need it.
 # Text fields can use Markdown: **bold text**, and an empty line starts a new paragraph.
 
 - id: "foresight"
@@ -27,6 +28,9 @@
       text: "Foresight detects unusual values in your data and adjusts for them, so they don’t distort your forecast."
     - title: "AI assistant:"
       text: "Get a plain-language explanation of your results, then export them to Excel or save the charts as images."
+
+  extra_service: |
+    **Data design (optional service):** Not sure what data you need? We can help you design your data source around your industry’s standards and the KPIs you want to forecast.
 
   how_heading: "How it works"
   steps:
@@ -65,6 +69,9 @@
     - title: "AI assistant:"
       text: "Get a plain-language description of each group, then export your results to Excel or save the charts as images."
 
+  extra_service: |
+    **Data design (optional service):** Not sure what data you need? We can help you design your data source around your industry’s standards and the groups you want to understand.
+
   how_heading: "How it works"
   steps:
     - title: "Upload your data:"
@@ -101,6 +108,9 @@
       text: "You get a **full analysis of your data and the model’s performance**, so you know how reliable the results are."
     - title: "Ready to share:"
       text: "Download the results to Excel and pass them on to the teams who will act on them."
+
+  extra_service: |
+    **Data design (optional service):** Not sure what data you need? We can help you design your data source around your industry’s standards and what leaving means in your organization.
 
   how_heading: "How it works"
   steps:
@@ -140,6 +150,9 @@
       text: "Ask the whole collection at once instead of searching each file."
     - title: "Useful in every department:"
       text: "Works for contracts, policies, manuals, reports, company presentations and more."
+
+  extra_service: |
+    **Document preparation (optional service):** We can help you choose and organize your documents according to your industry’s standards and your needs.
 
   how_heading: "How it works"
   steps:

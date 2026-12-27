@@ -43,6 +43,10 @@ layout: default
           </ul>
         {% endif %}
 
+        {% if product.extra_service %}
+        <div class="product__extra">{{ product.extra_service | markdownify }}</div>
+        {% endif %}
+
         {% if product.steps %}
           {% if product.how_heading %}<h3>{{ product.how_heading }}</h3>{% endif %}
           <ol class="steps">
