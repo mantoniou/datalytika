@@ -30,7 +30,7 @@
       text: "Get a plain-language explanation of your results, then export them to Excel or save the charts as images."
 
   extra_service: |
-    **Data design (optional service):** Not sure what data you need? We can help you design your data source around your industry’s standards and the KPIs you want to forecast.
+    **Data design (optional service):** Not sure what data you need? We can help you design your data source around your industry’s standards and the KPIs you want to forecast. You can also start from one of our ready-made templates.
 
   how_heading: "How it works"
   steps:
@@ -70,7 +70,7 @@
       text: "Get a plain-language description of each group, then export your results to Excel or save the charts as images."
 
   extra_service: |
-    **Data design (optional service):** Not sure what data you need? We can help you design your data source around your industry’s standards and the groups you want to understand.
+    **Data design (optional service):** Not sure what data you need? We can help you design your data source around your industry’s standards and the groups you want to understand. You can also start from one of our ready-made templates.
 
   how_heading: "How it works"
   steps:
@@ -110,7 +110,7 @@
       text: "Download the results to Excel and pass them on to the teams who will act on them."
 
   extra_service: |
-    **Data design (optional service):** Not sure what data you need? We can help you design your data source around your industry’s standards and what leaving means in your organization.
+    **Data design (optional service):** Not sure what data you need? We can help you design your data source around your industry’s standards and what leaving means in your organization. You can also start from one of our ready-made templates.
 
   how_heading: "How it works"
   steps:
