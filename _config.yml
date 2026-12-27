@@ -21,6 +21,7 @@ plugins:
 
 exclude:
   - reference/
+  - figures/
   - README.md
   - CLAUDE.md
   - Gemfile
