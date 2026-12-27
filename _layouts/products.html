@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<h1 class="visually-hidden">{{ page.title }}</h1>
+{% include page-title.html title=page.title intro=page.intro %}
 
 <section class="product-tiles" aria-label="{{ page.title }}">
   <div class="container product-tiles__grid">

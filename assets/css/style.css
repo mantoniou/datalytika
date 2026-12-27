@@ -390,15 +390,17 @@ strong { font-weight: 600; color: var(--color-text-strong); }
   letter-spacing: 0.02em;
   text-transform: uppercase;
   color: #f5f5f5;
-  margin: 0 auto var(--space-m);
+  /* normal gap plus one empty line of subtitle text */
+  margin: 0 auto calc(var(--space-m) + 1.5 * var(--text-hero-sub));
   max-width: 15em;
 }
 
 .hero__subtitle {
   font-size: var(--text-hero-sub);
   line-height: 1.5;
-  max-width: 48rem;
+  max-width: 52rem;
   margin: 0 auto;
+  text-wrap: pretty; /* avoids a single word alone on the last line */
 }
 
 .cards {
@@ -489,6 +491,7 @@ strong { font-weight: 600; color: var(--color-text-strong); }
 
 /* Products */
 .product-tiles { padding-block: var(--space-xl); }
+.page-title + .product-tiles { padding-top: var(--space-s); }
 .product-tiles__grid {
   display: grid;
   gap: var(--space-l);

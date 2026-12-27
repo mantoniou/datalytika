@@ -8,7 +8,7 @@ description: "Ready-to-use AI products and expert services for customer analytic
 # Big dark banner at the top of the page
 hero:
   title: "AI that answers your business questions"
-  subtitle: "From smart tools to tailored solutions, we help companies put AI to work."
+  subtitle: "From AI-powered tools to tailored solutions, we help companies put AI to work. Start with one of our ready-made products, or let us build what you need. You get clear answers from your own data, and expert guidance along the way."
 
 # The two large blocks under the banner. "url" is the page the button opens.
 blocks:

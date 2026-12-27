@@ -14,6 +14,7 @@ This is the Datalytika website. You can change all the text yourself **without t
 | Home page – big banner heading and sentence | `index.md` | `hero:` → `title:` and `subtitle:` |
 | Home page – the two large blocks (Products, Services) | `index.md` | `blocks:` |
 | Home page – the contact strip at the bottom | `index.md` | `contact_strip:` |
+| Products page title ("Our Products") and the text under it | `products.md` | `title:` and `intro:` |
 | Services page title ("Our Services") and the sentence under it | `services.md` | `title:` and `intro:` |
 | Services page – the contact strip at the bottom | `services.md` | `contact_strip:` |
 | Services – each service's title, text and picture | `_data/services.yml` | one block per service |
